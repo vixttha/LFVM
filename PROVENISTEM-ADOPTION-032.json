@@ -1,0 +1,65 @@
+{
+  "added_upstream_paths": [
+    "DISTRIBUTION-MANIFEST.json",
+    "MIT-LICENSE.md",
+    "PROVENISTEM-LICENSE.md",
+    "PROVENISTEM-NOTICE.md",
+    "tools/license_guard.py"
+  ],
+  "archived_originals": {
+    "LIBRARY-AGENT-GUIDE.md": "legacy-provenistem-pre-032/LIBRARY-AGENT-GUIDE.md",
+    "LICENSE": "legacy-provenistem-pre-032/LICENSE",
+    "docs/ADOPTION.md": "legacy-provenistem-pre-032/docs/ADOPTION.md",
+    "docs/PORTABILITY-AND-MODULE-CONTRACT.md": "legacy-provenistem-pre-032/docs/PORTABILITY-AND-MODULE-CONTRACT.md",
+    "docs/PRODUCT-SCOPE-LOCK.md": "legacy-provenistem-pre-032/docs/PRODUCT-SCOPE-LOCK.md",
+    "tests/test_adopter_profiles.py": "legacy-provenistem-pre-032/tests/test_adopter_profiles.py",
+    "tests/test_hardening.py": "legacy-provenistem-pre-032/tests/test_hardening.py",
+    "tests/test_library.py": "legacy-provenistem-pre-032/tests/test_library.py",
+    "tests/test_modularity_contract.py": "legacy-provenistem-pre-032/tests/test_modularity_contract.py",
+    "tests/test_one_way_boundary.py": "legacy-provenistem-pre-032/tests/test_one_way_boundary.py",
+    "tests/test_unicode_index_integrity.py": "legacy-provenistem-pre-032/tests/test_unicode_index_integrity.py",
+    "tools/adopter.py": "legacy-provenistem-pre-032/tools/adopter.py",
+    "tools/library.py": "legacy-provenistem-pre-032/tools/library.py"
+  },
+  "changed_upstream_paths": [
+    "LIBRARY-AGENT-GUIDE.md",
+    "LICENSE",
+    "docs/ADOPTION.md",
+    "docs/PORTABILITY-AND-MODULE-CONTRACT.md",
+    "docs/PRODUCT-SCOPE-LOCK.md",
+    "tests/test_adopter_profiles.py",
+    "tests/test_hardening.py",
+    "tests/test_library.py",
+    "tests/test_modularity_contract.py",
+    "tests/test_one_way_boundary.py",
+    "tests/test_unicode_index_integrity.py",
+    "tools/adopter.py",
+    "tools/library.py"
+  ],
+  "custom_paths": [
+    "README.md"
+  ],
+  "historical_comparison_source": "5e1a60b99dc64b8618dff1de3acb25a89490fc7d",
+  "library_root": ".",
+  "license_boundary": "Prior license/notice bytes preserved wherever replaced; .32 license only covers its authorized portable scope, not adopter records or independent host works.",
+  "main_baseline": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+  "manifest_sha256": "c1a5ce5626d35bac75690944dcd61399c28aa490747bf36bd52334f75d556c84",
+  "permanent_ref": "Provenistem",
+  "predecessor": "043abd38e36cbe74940894b5db8dafb70da4b4a1",
+  "profile": "full",
+  "record_bytes_preserved": true,
+  "records": {
+    "features": 40,
+    "ideas": 18
+  },
+  "reviewed_legacy_replacements": [
+    "LIBRARY-AGENT-GUIDE.md",
+    "docs/ADOPTION.md",
+    "tests/test_adopter_profiles.py",
+    "tests/test_library.py",
+    "tools/adopter.py",
+    "tools/library.py"
+  ],
+  "source_commit": "9e0308b01b1276869eeb3021b748da3677ff4ce5",
+  "source_release": "https://github.com/vixttha/Provenistem/releases/tag/v0.0.2.32"
+}
