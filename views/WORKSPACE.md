@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: ba48555056b1d6d668b429a9765521a37aac9bff
+Projection input head: 7398078691a65db42a5087ba37cefda7bffd957c
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;30&#46;886407&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;33&#46;278907&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -115,5 +115,6 @@ Current and historical claims only; no execution order or clearance.
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bace5e3651dff9ee460b85cbdfa28b378484cfac
   - Uncertainty: membership_not_evidenced
-- [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Not Participating; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
+  - [Latest decision](../workspace/memberships/mem_b812162c5dfe40cab0d4a40dd46837cc.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required

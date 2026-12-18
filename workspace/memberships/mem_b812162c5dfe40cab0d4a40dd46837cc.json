@@ -1,0 +1,34 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "excluded",
+  "branch_id": "br_035242dbf56744f391a1bd0770d1aace",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:30.886407+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/ba48555056b1d6d668b429a9765521a37aac9bff/branches/records/br_035242dbf56744f391a1bd0770d1aace.json",
+      "revision": "ba48555056b1d6d668b429a9765521a37aac9bff",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:46:30.886407+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for arch-install/v0.0.1.8-lfvm",
+      "revision": "ba48555056b1d6d668b429a9765521a37aac9bff",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "ba48555056b1d6d668b429a9765521a37aac9bff",
+  "expected_tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+  "id": "mem_b812162c5dfe40cab0d4a40dd46837cc",
+  "previous_membership_id": null,
+  "reason": "One-time installation/metadata reconciliation evidence lane, not recurring project work. Installation succeeded on prior runner commit; preserved without deletion after this reconciliation.",
+  "recorded_at": "2026-12-18T14:46:30.886407+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}
