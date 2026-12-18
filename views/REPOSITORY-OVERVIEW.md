@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;LFVM
 
-Projection input head: c8dad48d032abd40ab4f8da7de2ee0260e69f546
+Projection input head: 7f261a4f6c070a9f891f0c7c1a2049da4669d0fe
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;17&#46;492366&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;17&#46;918776&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,8 +33,9 @@ Known identities: 13 | Present: 13 | Absent: 0 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_101fe65a9061490fa561aa1c071fbaef.json) — 19 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_83372d307b7e48978242bf2b47c815f8.json) — 20 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 19 · [Latest recorded receipt](../operations/receipts/op_7c5b9631284547a0b1bb7eee4f289289.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_83372d307b7e48978242bf2b47c815f8.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -49,7 +50,7 @@ Recorded branch events: 27. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -91,10 +92,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Feature / Active / None
   - Activity / completion / integration / restrictions: Blocked / Incomplete / Unintegrated / Owner Approval Required
   - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 93a79040916131d66c214d0d38266e90a6fca119 · [classification](../history/events/evt_60331615f00641b28a166d76d15b8d4e.json) · 2 event(s)
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — present / fresh / identity observed / recorded_blocked, recorded_incomplete
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — present / fresh / identity observed / metadata_operation_reconciliation_required, recorded_blocked, recorded_incomplete
   - Purpose / disposition / historical role: Feature / Active / None
   - Activity / completion / integration / restrictions: Blocked / Incomplete / Unintegrated / Owner Approval Required
-  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 · [classification](../history/events/evt_b2f3f20bd05844e0911e9cd6fffcf506.json) · 2 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 · [classification](../history/events/evt_b2f3f20bd05844e0911e9cd6fffcf506.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_83372d307b7e48978242bf2b47c815f8.json)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / None
   - Activity / completion / integration / restrictions: Idle / Complete / Unintegrated / Owner Approval Required
