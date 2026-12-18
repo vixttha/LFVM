@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: eaf86300fd71285e29e16d8c66712a40c22876ed
+Projection input head: 6c230943eef10d4b11b57ff8f4d53b3d66652ae2
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;36&#46;910770&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;39&#46;283441&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_1e35f60f88814061be81e1410dacc816.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_613cd2b519224d5b91dafdebf698f3c6.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_a4ab2dd4faf34983983a5722a6ce2455.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json) — pending; inspect actual readback; never redispatch automatically.
@@ -94,5 +94,5 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_6fac064886b04a2ea80356e03ab23d08.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip f92d9b623c51813bc627069eaad3e24273afadb1
   - Uncertainty: membership_not_evidenced
-- [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 3a81d55c23850b089084d48a925b1765147379dd
+- [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip 3a81d55c23850b089084d48a925b1765147379dd
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required

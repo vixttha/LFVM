@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Version-Issues-Hub",
+    "presence": "present",
+    "tip": "3a81d55c23850b089084d48a925b1765147379dd"
+  },
+  "after_classification": {
+    "activity": "Idle",
+    "completion": "Complete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "Version-Issues-Hub",
+    "presence": "present",
+    "tip": "3a81d55c23850b089084d48a925b1765147379dd"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:36.910770+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/3a81d55c23850b089084d48a925b1765147379dd/LFVM-CONTEXT.md",
+      "revision": "3a81d55c23850b089084d48a925b1765147379dd",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:36.910770+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/3a81d55c23850b089084d48a925b1765147379dd/LFVM-INSTALL.json",
+      "revision": "3a81d55c23850b089084d48a925b1765147379dd",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:36.910770+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/3a81d55c23850b089084d48a925b1765147379dd/ledger/issue-versions.json",
+      "revision": "3a81d55c23850b089084d48a925b1765147379dd",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "eaf86300fd71285e29e16d8c66712a40c22876ed",
+  "id": "evt_613cd2b519224d5b91dafdebf698f3c6",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
+  "recorded_at": "2026-12-18T14:45:36.910770+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "b9e88cd27012ceb2f62a8277a77f971e5cb48061",
+  "workspace_membership_id": null
+}
