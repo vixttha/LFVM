@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 7f261a4f6c070a9f891f0c7c1a2049da4669d0fe
+Projection input head: 39ff37acabe5ce144059b041b0542c024f61e5b8
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;17&#46;918776&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;20&#46;105529&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -56,6 +56,10 @@ No actionable implementation continuation is established by current recorded sco
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — review recorded blockers; [scope](../workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json); exact recorded revision def245737c883520792dab3bc8fd15290c361c5a; verify current host state and authority before acting.
   - Recorded context (not permission): Rebuild the existing indexes with the pinned native &#46;32 tooling&#44; verify native check&#47;build&#47;check and obtain an exact successful public runner without altering record bytes&#46;
 
+### Earlier obligations requiring reconciliation
+
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) · [Earlier scope](../workspace/scopes/scope_babb009df23247389243388ba8bf5547.json) · revision 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 — not a current assignment.
+
 ## Recorded relationships
 
 Current and historical claims only; no execution order or clearance.
@@ -94,8 +98,15 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
   - Uncertainty: membership_not_evidenced
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Participating; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
+  - [Latest decision](../workspace/memberships/mem_554c5b87cb464ae4bbe1fa792c01fb8a.json) · basis current&#95;work
+  - Uncertainty: metadata_operation_reconciliation_required
+  - [Scope](../workspace/scopes/scope_babb009df23247389243388ba8bf5547.json): Blank spreadsheet v0&#46;0&#46;0&#46;1 pre&#45;build architecture&#44; remaining findings and schema acceptance&#59; no workbook production without the separate gate&#46;; scope status outstanding; work Blocked; integration Unintegrated; release Unreleased; revision 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
+    - [Scope status decision](../workspace/memberships/mem_554c5b87cb464ae4bbe1fa792c01fb8a.json)
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: 28 blank architecture findings remain subject to reconciliation&#46;
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Actual schema approval and trusted release&#45;gate acceptance absent&#46;
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Workbook production remains unauthorized&#46;
+    - Earlier or unresolved scope next context: Reconcile the remaining 28 findings and agree the actual schema and release&#45;gate contract&#59; obtain owner approval before workbook creation&#46;
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Integrated; tip def245737c883520792dab3bc8fd15290c361c5a

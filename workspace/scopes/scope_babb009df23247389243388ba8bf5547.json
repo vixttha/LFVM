@@ -1,0 +1,80 @@
+{
+  "base": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+  "blockers": [
+    "28 blank architecture findings remain subject to reconciliation.",
+    "Actual schema approval and trusted release-gate acceptance absent.",
+    "Workbook production remains unauthorized."
+  ],
+  "branch_id": "br_2611ae1ac402465489183c67e9bf5c73",
+  "context_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/README.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/FOUNDATION-GATE.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/PREPRODUCTION-QUALIFICATION.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45939466420",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "description": "Blank spreadsheet v0.0.0.1 pre-build architecture, remaining findings and schema acceptance; no workbook production without the separate gate.",
+  "head": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+  "id": "scope_babb009df23247389243388ba8bf5547",
+  "integration": "Unintegrated",
+  "next_context": "Reconcile the remaining 28 findings and agree the actual schema and release-gate contract; obtain owner approval before workbook creation.",
+  "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+  "relationships": [],
+  "release_condition": "Unreleased",
+  "release_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/README.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/FOUNDATION-GATE.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/PREPRODUCTION-QUALIFICATION.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:17.918776+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45939466420",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "work_condition": "Blocked"
+}
