@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 27543fd21a4ba202259a1fa5be3ee956c4715a69
+Projection input head: ad11a6b354a19610e4e0402648e22ad8bafc91e3
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;34&#46;306773&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;36&#46;593684&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -115,5 +115,6 @@ Current and historical claims only; no execution order or clearance.
 
 ## Unresolved or requiring reconciliation (1)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bace5e3651dff9ee460b85cbdfa28b378484cfac
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bace5e3651dff9ee460b85cbdfa28b378484cfac
+  - [Latest decision](../workspace/memberships/mem_268c4c6a2f8444dcb3775b2115fb8388.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
