@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 6cda4a9b2a184c173d08373c332544510821d559
+Projection input head: 5d8f156b033387dcf2f78c7873fdc5f7056a4e4e
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;24&#46;212047&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;26&#46;465238&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -113,7 +113,8 @@ Current and historical claims only; no execution order or clearance.
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
   - Uncertainty: membership_not_evidenced
-- [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Not Participating; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
+  - [Latest decision](../workspace/memberships/mem_c45ed57d603042cc92e2bda0034b8474.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Integrated; tip def245737c883520792dab3bc8fd15290c361c5a
   - Uncertainty: membership_not_evidenced
