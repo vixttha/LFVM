@@ -1,0 +1,34 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "excluded",
+  "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a/branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json",
+      "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Version-Issues-Hub",
+      "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+  "expected_tip": "3a81d55c23850b089084d48a925b1765147379dd",
+  "id": "mem_6adc8d90a69741879137fb6cfc740541",
+  "previous_membership_id": null,
+  "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
+  "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}
