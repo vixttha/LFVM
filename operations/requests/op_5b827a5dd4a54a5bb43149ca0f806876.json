@@ -1,0 +1,49 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; Version-Issues-Hub lifecycle_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
+  "expected_head": "eaf86300fd71285e29e16d8c66712a40c22876ed",
+  "expected_refs": {
+    "A.R.C.H": "eaf86300fd71285e29e16d8c66712a40c22876ed",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "3a81d55c23850b089084d48a925b1765147379dd",
+  "expected_tree": "b9e88cd27012ceb2f62a8277a77f971e5cb48061",
+  "id": "op_5b827a5dd4a54a5bb43149ca0f806876",
+  "kind": "metadata",
+  "name": "Version-Issues-Hub",
+  "operation": "lifecycle_decision",
+  "payload_digest": "b772fbaaebedd3dc37012c92eabfaf511792d06cdc255a28ad5175a620234793",
+  "planned_changes": [
+    {
+      "after": "aee997fb7654bd2c585710983b57388eb5ca9da2",
+      "before": "291f4554cdedf77fb1b54b00837fd4ca1277f653",
+      "path": "branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json"
+    },
+    {
+      "after": "3c57254d8df11db4ddf2905537addef3a585fb41",
+      "before": null,
+      "path": "history/events/evt_613cd2b519224d5b91dafdebf698f3c6.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:45:36.910770+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}

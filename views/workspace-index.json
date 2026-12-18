@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "b2092a01f52177dc95bd05256de4f1dd2557d32acf596c09e98d219be46ebebb",
+  "canonical_digest": "b5971067bd42ae4f4cd2cdd27d5387852eceb10d82dfb0592f7d88798a8a7fd0",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,16 +8,22 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:36.633955+00:00",
+  "generated_at": "2026-12-18T14:45:36.910770+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 20,
     "latest_event_path": "history/events/evt_1e35f60f88814061be81e1410dacc816.json",
     "latest_receipt_path": "operations/receipts/op_a4ab2dd4faf34983983a5722a6ce2455.json",
-    "latest_request_path": "operations/requests/op_43e1fa92071d41938eb40e92a56a28a3.json",
-    "pending": [],
+    "latest_request_path": "operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json"
+      }
+    ],
     "receipt_count": 5,
-    "request_count": 5
+    "request_count": 6
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
   "last_successful_observation_at": "2026-12-18T14:45:22.825894+00:00",
@@ -102,12 +108,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "3146177c8f51cab872a41d2f7c1a96971ec91a0b",
+  "source_head": "eaf86300fd71285e29e16d8c66712a40c22876ed",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -484,7 +490,8 @@
       "scopes": [],
       "tip": "3a81d55c23850b089084d48a925b1765147379dd",
       "uncertainty": [
-        "membership_not_evidenced"
+        "membership_not_evidenced",
+        "metadata_operation_reconciliation_required"
       ]
     }
   ],
