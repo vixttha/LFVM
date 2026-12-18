@@ -1,0 +1,46 @@
+{
+  "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+  "changed_records": [
+    {
+      "after": "699eabc7831441cf4e47bf73d7ecabd09ff21cc3",
+      "before": "06da80509c0b65b8ddaebf05d7a9daa66a0cef3b",
+      "path": "branches/records/br_53ab3e1266234d009727fdba8a778f2f.json"
+    },
+    {
+      "after": "9a4650057b01bbc60606ba5f49279a3c7b9b0636",
+      "before": null,
+      "path": "history/events/evt_e42b3e899d9743e98ba1bf759851226c.json"
+    }
+  ],
+  "expected_head": "d02ade2148a8b8fc16e94bd8bb86aaa20c0363b9",
+  "id": "op_434cd8945b0846a982c7d3d9bf46d634",
+  "intent_head": "fcc7d3e2686fd341d77a708542e014a60f2faa5f",
+  "kind": "metadata",
+  "limitations": [],
+  "observed_head": "d02ade2148a8b8fc16e94bd8bb86aaa20c0363b9",
+  "observed_refs": {
+    "A.R.C.H": "d02ade2148a8b8fc16e94bd8bb86aaa20c0363b9",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "observed_tree": "141b8fe6879e19253c6ed4fe8d06f868b93cede8",
+  "operation": "lifecycle_decision",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-18T14:45:34.021643+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "request_id": "op_96827edfc0a141278732d4173e9a0a39",
+  "schema_version": 1
+}
