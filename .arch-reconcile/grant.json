@@ -1,0 +1,315 @@
+{
+  "repository": "vixttha/LFVM",
+  "provider_id": 1473814679,
+  "owner_login": "vixttha",
+  "owner_id": 237333433,
+  "source_repository": "vixttha/A.R.C.H-Active-Retired-Continuous-History",
+  "source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "source_version": "v0.0.1.8",
+  "default_branch": "main",
+  "refs": {
+    "A.R.C.H": "bace5e3651dff9ee460b85cbdfa28b378484cfac",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "7962a0ac168c90202fcf8184efa08a215e67ca42",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "runner_branch": "arch-install/v0.0.1.8-lfvm",
+  "workflow": ".github/workflows/arch-install.yml",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "rights_reference": "Owner-confirmed A.R.C.H rights-holder; authenticated same GitHub owner for LFVM and source; authorized installation in own repository only",
+  "blobs": {
+    "LICENSE": "90abd0e6c64a135f42451762337a397bf27f4862",
+    "README.md": "32811fd709eb4249f56475beffa1d7760f1593f0",
+    "AGENTS.md": "ec9869471b30df882a687a2a9870ed42bee2ea9a",
+    "tools/README.md": "c84faed15a1890eaa0682fabf4d142a145cfc8d5",
+    "tools/arch_core.py": "730d14ce91476db8c1849848facba951c7da631a",
+    "tools/arch_storage.py": "f67a0be4ac6724333ec130e8ce692a63ea040e61",
+    "schemas/v1/branch-record.schema.json": "956b392b3c42a06e3a904ae800a2da5938bcb6d5",
+    "schemas/v1/event.schema.json": "8798bd0a32a3c3c3ff6e6e17bfaf3727a312c72f",
+    "schemas/v1/observation.schema.json": "28c290c6d85c6c337ca86d24b2f1e3a834fa6d0f",
+    "schemas/v1/operation.schema.json": "cf1ad6862d9898532ccfcd16a1eaa7d24a73b46a",
+    "schemas/v1/policy.schema.json": "8112baf8a6212bd4d98bb998b1aa1916a63bec83",
+    "schemas/v1/report.schema.json": "1fd4665f459398931804f3e13c856441f1d3f510",
+    "schemas/v1/repository.schema.json": "bbf705691ffd89061c917273ef6c2bbdecb14c7c",
+    "schemas/v1/work-scope.schema.json": "e067985b687a4a2965e23787d08d5e248feb35d3",
+    "schemas/v1/workspace-membership.schema.json": "304d0fbc9802fc98eaea81f1582ab712857706f7"
+  },
+  "items": {
+    "main": {
+      "changes": {
+        "purpose": "Release",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Incomplete",
+        "integration": "Unknown",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Default product baseline contains only the project README; no LFVM release or owner-approved main integration. Excluded from unreleased workspace as baseline, not an active task.",
+      "paths": [
+        "README.md"
+      ],
+      "scope": null,
+      "run": null
+    },
+    "Brand-Identity": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Incomplete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent optional branding support kit installed; LFVM proposed name/positioning only, no accepted artwork or brand lock. No presently assigned brand work.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        "LFVM-INSTALL.json"
+      ],
+      "scope": null,
+      "run": null
+    },
+    "Lydite-Test-Vault": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        "LFVM-REPAIR.json"
+      ],
+      "scope": null,
+      "run": 45937842099
+    },
+    "Provenistem": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Blocked",
+        "completion": "Incomplete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent .32 catalog (40 features, 18 ideas); native check/build passed but exact push CI failed because generated indexes drifted. Current owner-requested adoption maintenance is outstanding.",
+      "paths": [
+        "PROVENISTEM-ADOPTION-032.json",
+        "LFVM-CONTEXT.md"
+      ],
+      "scope": {
+        "condition": "Blocked",
+        "description": "Reconcile the installed official .32 adoption and generated catalog indexes, preserving all 40 features and 18 ideas.",
+        "blockers": [
+          "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
+        ],
+        "next": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes."
+      },
+      "run": 48266868706
+    },
+    "Veraphify": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent archive/evidence support kit and scoped repair passed; no eligible Graphify receipt or archive asserted. No current separate archive work.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        "LFVM-REPAIR.json"
+      ],
+      "scope": null,
+      "run": 45937799271
+    },
+    "Version-Issues-Hub": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        "LFVM-INSTALL.json",
+        "ledger/issue-versions.json"
+      ],
+      "scope": null,
+      "run": null
+    },
+    "readme-hq": {
+      "changes": {
+        "purpose": "Documentation",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Idle",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent documentation support kit and scoped link repair passed; no main publication or current separate README task authorized.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        "LFVM-REPAIR.json"
+      ],
+      "scope": null,
+      "run": 45937808045
+    },
+    "library-of-free-virtual-machines-spreadsheet-template": {
+      "changes": {
+        "purpose": "Feature",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Blocked",
+        "completion": "Incomplete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent blank template producer; pre-build checks pass, but 28 architectural findings and owner-approved schema/release controls remain pending; actual workbook does not exist.",
+      "paths": [
+        "README.md",
+        "FOUNDATION-GATE.md",
+        "PREPRODUCTION-QUALIFICATION.md"
+      ],
+      "scope": {
+        "condition": "Blocked",
+        "description": "Blank spreadsheet v0.0.0.1 pre-build architecture, remaining findings and schema acceptance; no workbook production without the separate gate.",
+        "blockers": [
+          "28 blank architecture findings remain subject to reconciliation.",
+          "Actual schema approval and trusted release-gate acceptance absent.",
+          "Workbook production remains unauthorized."
+        ],
+        "next": "Reconcile the remaining 28 findings and agree the actual schema and release-gate contract; obtain owner approval before workbook creation."
+      },
+      "run": 45939466420
+    },
+    "library-of-free-virtual-machines-spreadsheet-library": {
+      "changes": {
+        "purpose": "Feature",
+        "disposition": "Active",
+        "historical_role": "None",
+        "activity": "Blocked",
+        "completion": "Incomplete",
+        "integration": "Unintegrated",
+        "restrictions": "Owner Approval Required"
+      },
+      "reason": "Permanent research library consumer; pre-build checks pass, data v0.0.0.1 depends on accepted blank template. 54 researched offers are not imported records and no workbook exists.",
+      "paths": [
+        "README.md",
+        "FOUNDATION-GATE.md",
+        "TEMPLATE-CONTRACT.md",
+        "PREPRODUCTION-QUALIFICATION.md"
+      ],
+      "scope": {
+        "condition": "Blocked",
+        "description": "Filled research-library v0.0.0.1 planning and evidence reconciliation; no accepted data edition.",
+        "blockers": [
+          "Accepted blank template required.",
+          "Seven filled readiness findings and production-only acceptance controls remain open.",
+          "54 prior research offers have not been imported."
+        ],
+        "next": "Once the template is accepted under its own gate, reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance; no import until authorized.",
+        "depends": "library-of-free-virtual-machines-spreadsheet-template"
+      },
+      "run": 45939474351
+    },
+    "review/provenistem-032-legacy-adoption": {
+      "changes": {
+        "purpose": "Audit",
+        "disposition": "Legacy",
+        "historical_role": "Previous Implementation",
+        "activity": "Dormant",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Read-only"
+      },
+      "reason": "Preserved review-only candidate of the .32 legacy conversion. Successful historical review run; diverges from the selected permanent revision by one commit on each side. Keep as evidence, not active development.",
+      "paths": [
+        "LFVM-CONTEXT.md",
+        ".github/workflows/provenistem-032-legacy-adoption.yml"
+      ],
+      "scope": null,
+      "run": 48266535345
+    },
+    "review/provenistem-032-legacy-qualified": {
+      "changes": {
+        "purpose": "Audit",
+        "disposition": "Legacy",
+        "historical_role": "Snapshot",
+        "activity": "Dormant",
+        "completion": "Complete",
+        "integration": "Integrated",
+        "restrictions": "Read-only"
+      },
+      "reason": "Historical qualified adoption snapshot shares the exact selected permanent Provenistem tip. Integrated here means the candidate is identical to the permanent branch, not merged to main or currently passing CI.",
+      "paths": [
+        "PROVENISTEM-ADOPTION-032.json"
+      ],
+      "scope": null,
+      "run": 48266868706
+    },
+    "arch-install/v0.0.1.8-lfvm": {
+      "changes": {
+        "purpose": "Infrastructure",
+        "disposition": "Legacy",
+        "historical_role": "Audit Evidence",
+        "activity": "Dormant",
+        "completion": "Complete",
+        "integration": "Unintegrated",
+        "restrictions": "Read-only"
+      },
+      "reason": "One-time installation/metadata reconciliation evidence lane, not recurring project work. Installation succeeded on prior runner commit; preserved without deletion after this reconciliation.",
+      "paths": [
+        ".arch-reconcile/grant.json"
+      ],
+      "scope": null,
+      "run": 50316934242
+    },
+    "A.R.C.H": {
+      "changes": null,
+      "reason": "Canonical system branch is expressly excluded from project lifecycle classification by A.R.C.H v0.0.1.8; record an explicit non-participating system membership, not a project work scope.",
+      "paths": [
+        "manifest.json"
+      ],
+      "scope": null
+    }
+  },
+  "trees": {
+    "A.R.C.H": "d05d6a0f360a8b230f9a95e870b8d43d72cf5857",
+    "Brand-Identity": "98366ac93a9202b4e76f707624f2c6fc77b8619f",
+    "Lydite-Test-Vault": "6195af3fe58f828ee9321d80e4746e911cc27c74",
+    "Provenistem": "1c65ee9e25293c22357ab87b99e82d5d3c9fff52",
+    "Veraphify": "6ab2139c124925cd45fbf48724926e8d5b64d2d2",
+    "Version-Issues-Hub": "b9e88cd27012ceb2f62a8277a77f971e5cb48061",
+    "arch-install/v0.0.1.8-lfvm": "750f8bd7cf8b0e72cdb7271439d32127bbee8099",
+    "library-of-free-virtual-machines-spreadsheet-library": "1f0fab98a79be6ae83d424280843ecb7931e5c5b",
+    "library-of-free-virtual-machines-spreadsheet-template": "5cbb02f214af9f3be7050adf6ead81191c7d2efb",
+    "main": "d1a800420b2a36f49dba4e1cde087891563cdd18",
+    "readme-hq": "929741acaf4dcdb916e27788fe444d09e193a6e6",
+    "review/provenistem-032-legacy-adoption": "13e2b7fec2914317bb49f43e1ee56cdd86044456",
+    "review/provenistem-032-legacy-qualified": "1c65ee9e25293c22357ab87b99e82d5d3c9fff52"
+  },
+  "prior_runner": "7962a0ac168c90202fcf8184efa08a215e67ca42"
+}
