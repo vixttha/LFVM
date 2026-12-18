@@ -1,0 +1,29 @@
+name: One-time LFVM A.R.C.H installation
+on:
+  push:
+    branches: ['arch-install/v0.0.1.8-lfvm']
+    paths: ['.github/workflows/arch-install.yml', '.arch-install/**']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: lfvm-arch-one-time-install
+  cancel-in-progress: false
+jobs:
+  install:
+    if: github.actor == 'vixttha' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify exact owner scope and execute native A.R.C.H installation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/arch-install"
+          git init --bare "$RUNNER_TEMP/arch-install/runner.git"
+          git --git-dir="$RUNNER_TEMP/arch-install/runner.git" fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git --git-dir="$RUNNER_TEMP/arch-install/runner.git" show "$GITHUB_SHA:.arch-install/install.py" > "$RUNNER_TEMP/arch-install/install.py"
+          git --git-dir="$RUNNER_TEMP/arch-install/runner.git" show "$GITHUB_SHA:.arch-install/grant.json" > "$RUNNER_TEMP/arch-install/grant.json"
+          python "$RUNNER_TEMP/arch-install/install.py" "$RUNNER_TEMP/arch-install/grant.json"
