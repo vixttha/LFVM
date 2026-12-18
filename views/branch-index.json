@@ -275,6 +275,7 @@
     {
       "activity": "Idle",
       "attention": [
+        "metadata_operation_reconciliation_required",
         "recorded_incomplete"
       ],
       "bound_default_name": false,
@@ -412,6 +413,7 @@
         "status": "commit_timestamp_claim",
         "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
       },
+      "pending_metadata_operation_path": "operations/requests/op_a3e8505548be45108ab2b8f37810cdab.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -2072,7 +2074,7 @@
       "tip": "3a81d55c23850b089084d48a925b1765147379dd"
     }
   ],
-  "canonical_digest": "cd0852c1bd0a88c7d6285d3e942e32141b96f213826228b2b1bacc23cd3be856",
+  "canonical_digest": "b80a488ad8f10bd81c1fd31eb82ccdda650dcb3691e8046e8fbfefe73a96b717",
   "counts": {
     "absent": 0,
     "present": 13,
@@ -2081,16 +2083,22 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:59.309830+00:00",
+  "generated_at": "2026-12-18T14:45:59.667941+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
     "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
     "latest_receipt_path": "operations/receipts/op_cff111bf214245e8b0b37867878a7371.json",
-    "latest_request_path": "operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json",
-    "pending": [],
+    "latest_request_path": "operations/requests/op_a3e8505548be45108ab2b8f37810cdab.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_a3e8505548be45108ab2b8f37810cdab.json"
+      }
+    ],
     "receipt_count": 13,
-    "request_count": 13
+    "request_count": 14
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
   "last_successful_observation_at": "2026-12-18T14:45:22.825894+00:00",
@@ -2174,11 +2182,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "1ae1dfecbafd7e3d73afb30d446e6e5d414d8653",
+  "source_head": "5dfd715a9cd438422beb8d4bcf5d97d0d1035253",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
