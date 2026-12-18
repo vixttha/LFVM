@@ -1,0 +1,12 @@
+{
+  "canonical_branch": "A.R.C.H",
+  "default_branch": "main",
+  "id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "installed_at": "2026-12-18T14:35:46.417930+00:00",
+  "provider": "github",
+  "provider_id": 1473814679,
+  "repository": "vixttha/LFVM",
+  "schema_version": 1,
+  "source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}

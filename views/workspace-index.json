@@ -1,0 +1,52 @@
+{
+  "canonical_digest": "807c0da81e16dcdb6c4e9bd4f60e8eb2e5977c607c80e3db237ed3639309c312",
+  "counts": {
+    "not_participating": 0,
+    "participating": 0,
+    "unresolved": 0
+  },
+  "coverage": "unavailable",
+  "dependency_coverage": "recorded_scope_relationships_only",
+  "freshness": "unavailable",
+  "generated_at": "2026-12-18T14:35:46.417930+00:00",
+  "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "investigation": {
+    "history_count": 0,
+    "latest_event_path": null,
+    "latest_receipt_path": null,
+    "latest_request_path": null,
+    "pending": [],
+    "receipt_count": 0,
+    "request_count": 0
+  },
+  "last_observed_at": null,
+  "last_successful_observation_at": null,
+  "last_successful_observation_id": null,
+  "limitations": [
+    "no observation recorded"
+  ],
+  "not_participating": [],
+  "observation_configuration": {
+    "host_schedule_activation": "unverified",
+    "interval_seconds": null,
+    "mode": "manual"
+  },
+  "observation_id": null,
+  "observation_path": null,
+  "observation_provenance": null,
+  "observation_source": null,
+  "operational_status": {
+    "latest_attempt_complete": false,
+    "live_inventory": "unverified",
+    "live_schedule": "unverified",
+    "pending_operations": 0
+  },
+  "participating": [],
+  "repository": "vixttha/LFVM",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "source_head": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+  "stale_after_seconds": 604800,
+  "unresolved": [],
+  "view_version": 2,
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}
