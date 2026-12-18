@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f"
+  },
+  "after_classification": {
+    "activity": "Idle",
+    "completion": "Complete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "Lydite-Test-Vault",
+    "presence": "present",
+    "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:29.181967+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/b0b90208a795acb9de3127ab4d28194ec96b6d5f/LFVM-CONTEXT.md",
+      "revision": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:29.181967+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/b0b90208a795acb9de3127ab4d28194ec96b6d5f/LFVM-REPAIR.json",
+      "revision": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:29.181967+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45937842099",
+      "revision": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "520b0ba8bfa1e7bbb1079afe8c43e4d363064ea2",
+  "id": "evt_0f34c0bfc576451f8bdc735fac234be4",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
+  "recorded_at": "2026-12-18T14:45:29.181967+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "6195af3fe58f828ee9321d80e4746e911cc27c74",
+  "workspace_membership_id": null
+}

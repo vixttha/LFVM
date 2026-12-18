@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "f7e0437801cd7ca0f6be44773c21ddc0d9fc007e7f6293df9523d3ccdfcfc6c1",
+  "canonical_digest": "e64fc2d9c67800d4beb160f64dde9c39327ef1c8b405f1956c724236437c25d3",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:29.181967+00:00",
+  "generated_at": "2026-12-18T14:45:31.142999+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 17,
-    "latest_event_path": "history/events/evt_6f10b641dd854241b0c79a7faf8810d4.json",
+    "history_count": 18,
+    "latest_event_path": "history/events/evt_0f34c0bfc576451f8bdc735fac234be4.json",
     "latest_receipt_path": "operations/receipts/op_9290ddf1510f4bf7a6ca9f8527ea3e25.json",
     "latest_request_path": "operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json",
     "pending": [
@@ -113,7 +113,7 @@
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "520b0ba8bfa1e7bbb1079afe8c43e4d363064ea2",
+  "source_head": "18200357607e01de11f7bddc0c01e554bb4eb1fa",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -262,25 +262,25 @@
       ]
     },
     {
-      "activity": "Unknown",
+      "activity": "Idle",
       "authority_status": "external_verification_required",
       "branch_context": null,
       "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
-      "completion": "Unknown",
+      "completion": "Complete",
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
-      "integration": "Unknown",
+      "integration": "Unintegrated",
       "membership_history": [],
       "name": "Lydite-Test-Vault",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
       "recorded_membership": "Unresolved",
       "reports": [],
