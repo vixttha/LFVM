@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "e64fc2d9c67800d4beb160f64dde9c39327ef1c8b405f1956c724236437c25d3",
+  "canonical_digest": "91ebdf85768296a2ab4a73d502b0a6914669ee60c87957867e18550044732cbd",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:31.142999+00:00",
+  "generated_at": "2026-12-18T14:45:31.441480+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 18,
     "latest_event_path": "history/events/evt_0f34c0bfc576451f8bdc735fac234be4.json",
-    "latest_receipt_path": "operations/receipts/op_9290ddf1510f4bf7a6ca9f8527ea3e25.json",
+    "latest_receipt_path": "operations/receipts/op_a1aaa082ce0f4a35bca9d3cfa5cb6b4c.json",
     "latest_request_path": "operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json"
-      }
-    ],
-    "receipt_count": 2,
+    "pending": [],
+    "receipt_count": 3,
     "request_count": 3
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
@@ -108,12 +102,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "18200357607e01de11f7bddc0c01e554bb4eb1fa",
+  "source_head": "be052efc6892117c4985509cf53a628b0a9837c6",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -287,8 +281,7 @@
       "scopes": [],
       "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {
