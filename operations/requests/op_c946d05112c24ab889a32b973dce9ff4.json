@@ -1,0 +1,49 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; Brand-Identity lifecycle_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_7c13ebb7d3254f65a74e065bbbce2972",
+  "expected_head": "3694b3b83e19832d44cd39b3c9277e4e7913c179",
+  "expected_refs": {
+    "A.R.C.H": "3694b3b83e19832d44cd39b3c9277e4e7913c179",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+  "expected_tree": "98366ac93a9202b4e76f707624f2c6fc77b8619f",
+  "id": "op_c946d05112c24ab889a32b973dce9ff4",
+  "kind": "metadata",
+  "name": "Brand-Identity",
+  "operation": "lifecycle_decision",
+  "payload_digest": "0b1855f90adec2e0fe25380358c25bdf9f8cc750f81d160cc3c1c9c930516d7a",
+  "planned_changes": [
+    {
+      "after": "2c22f9395cf00c5793a1b3a7434a2a21659f031a",
+      "before": "4ee41b92e7d7f083e185972f22ce6589ef563761",
+      "path": "branches/records/br_7c13ebb7d3254f65a74e065bbbce2972.json"
+    },
+    {
+      "after": "f11fc43e87a9d1e513f465c9f89dc1e66bef3daf",
+      "before": null,
+      "path": "history/events/evt_6f10b641dd854241b0c79a7faf8810d4.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Permanent optional branding support kit installed; LFVM proposed name/positioning only, no accepted artwork or brand lock. No presently assigned brand work.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:45:26.658108+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}
