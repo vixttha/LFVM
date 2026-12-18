@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "library-of-free-virtual-machines-spreadsheet-library",
+    "presence": "present",
+    "tip": "93a79040916131d66c214d0d38266e90a6fca119"
+  },
+  "before": null,
+  "branch_id": "br_140e2b366c0a43138f8ba47b260b442e",
+  "id": "evt_93d7459d6e2240f59ba4beb7a9df3283",
+  "kind": "discovered",
+  "observation_id": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "recorded_at": "2026-12-18T14:35:49.894706+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}

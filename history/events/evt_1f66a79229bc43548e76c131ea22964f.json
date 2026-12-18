@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "A.R.C.H",
+    "presence": "present",
+    "tip": "49db99f1778ba3b4efdf491164f209c5b8d2955c"
+  },
+  "before": null,
+  "branch_id": "br_06ede372e97f4d72945f5de4b52d0fc4",
+  "id": "evt_1f66a79229bc43548e76c131ea22964f",
+  "kind": "discovered",
+  "observation_id": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "recorded_at": "2026-12-18T14:35:49.894706+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}

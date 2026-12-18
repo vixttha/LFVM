@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "review/provenistem-032-legacy-adoption",
+    "presence": "present",
+    "tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b"
+  },
+  "before": null,
+  "branch_id": "br_886af85cbad647248f51e10d0937479b",
+  "id": "evt_23938b4cb6f043579908b165cf9b94d8",
+  "kind": "discovered",
+  "observation_id": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "recorded_at": "2026-12-18T14:35:49.894706+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}

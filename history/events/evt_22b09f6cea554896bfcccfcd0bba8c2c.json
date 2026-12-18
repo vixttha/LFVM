@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "f92d9b623c51813bc627069eaad3e24273afadb1"
+  },
+  "before": null,
+  "branch_id": "br_6fac064886b04a2ea80356e03ab23d08",
+  "id": "evt_22b09f6cea554896bfcccfcd0bba8c2c",
+  "kind": "discovered",
+  "observation_id": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "recorded_at": "2026-12-18T14:35:49.894706+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}

@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-18T14:35:49.894706+00:00",
+  "historical_role": "Unknown",
+  "id": "br_bcdae6c0451748908f86c4a4df82d98b",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "last_seen": "2026-12-18T14:35:49.894706+00:00",
+  "name": "Version-Issues-Hub",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "3a81d55c23850b089084d48a925b1765147379dd"
+}

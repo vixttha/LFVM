@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "Brand-Identity",
+    "presence": "present",
+    "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
+  },
+  "before": null,
+  "branch_id": "br_7c13ebb7d3254f65a74e065bbbce2972",
+  "id": "evt_455b83ed4cb247b1870fd2c392e5c4cf",
+  "kind": "discovered",
+  "observation_id": "obs_e897f9270adf46318d17229ee2ba0dee",
+  "recorded_at": "2026-12-18T14:35:49.894706+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}
