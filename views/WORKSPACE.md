@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 6578b80108c1e46401d9291ae8eee4bc2e78436c
+Projection input head: 16aefc2c23b10f271db725b87bba1ed30ed603f1
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;23&#46;249870&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;23&#46;757176&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_b600d80472f54556ab746ff6b2c86f67.json) — 21 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 20 · [Latest recorded receipt](../operations/receipts/op_26919c24c90644da88e1a33ab65e24b5.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_b600d80472f54556ab746ff6b2c86f67.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 21 · [Latest recorded receipt](../operations/receipts/op_1d4f6620193649c39048a52ace6b0417.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -49,27 +48,34 @@ Start with a supported participating decision and its current scope. Confirm the
 
 Earlier outstanding scopes retain obligations at their recorded revision. Their blockers are not automatically current blockers; consult the latest branch context and authorized scope evidence. Unknown membership does not mean active work, retirement or exclusion.
 
-Participating: 2 | Recorded exclusions: 6 | Unresolved membership: 5
+Participating: 3 | Recorded exclusions: 6 | Unresolved membership: 4
 
 No actionable implementation continuation is established by current recorded scopes.
 
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — review recorded blockers; [scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json); exact recorded revision 93a79040916131d66c214d0d38266e90a6fca119; verify current host state and authority before acting.
+  - Recorded context (not permission): Once the template is accepted under its own gate&#44; reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance&#59; no import until authorized&#46;
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — review recorded blockers; [scope](../workspace/scopes/scope_babb009df23247389243388ba8bf5547.json); exact recorded revision 60b0841bedfc592fcf77ede4a7dd63a978a42fd9; verify current host state and authority before acting.
   - Recorded context (not permission): Reconcile the remaining 28 findings and agree the actual schema and release&#45;gate contract&#59; obtain owner approval before workbook creation&#46;
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — review recorded blockers; [scope](../workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json); exact recorded revision def245737c883520792dab3bc8fd15290c361c5a; verify current host state and authority before acting.
   - Recorded context (not permission): Rebuild the existing indexes with the pinned native &#46;32 tooling&#44; verify native check&#47;build&#47;check and obtain an exact successful public runner without altering record bytes&#46;
 
-### Earlier obligations requiring reconciliation
-
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) · [Earlier scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json) · revision 93a79040916131d66c214d0d38266e90a6fca119 — not a current assignment.
-
 ## Recorded relationships
 
 Current and historical claims only; no execution order or clearance.
 
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — depends&#95;on — [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json); requires reconciliation; target Participating; [source scope and evidence](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json)
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — depends&#95;on — [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json); current recorded claim; target Participating; [source scope and evidence](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json)
 
-## Supported participating decisions (2)
+## Supported participating decisions (3)
 
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Participating; recorded membership Participating; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
+  - [Latest decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json) · basis current&#95;work
+  - [Scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json): Filled research&#45;library v0&#46;0&#46;0&#46;1 planning and evidence reconciliation&#59; no accepted data edition&#46;; scope status current; work Blocked; integration Unintegrated; release Unreleased; revision 93a79040916131d66c214d0d38266e90a6fca119
+    - [Scope status decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json)
+    - Current scope recorded blocker: Accepted blank template required&#46;
+    - Current scope recorded blocker: Seven filled readiness findings and production&#45;only acceptance controls remain open&#46;
+    - Current scope recorded blocker: 54 prior research offers have not been imported&#46;
+    - Current scope next context: Once the template is accepted under its own gate&#44; reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance&#59; no import until authorized&#46;
+    - Recorded depends_on: [branch](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json)
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Participating; recorded membership Participating; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
   - [Latest decision](../workspace/memberships/mem_554c5b87cb464ae4bbe1fa792c01fb8a.json) · basis current&#95;work
   - [Scope](../workspace/scopes/scope_babb009df23247389243388ba8bf5547.json): Blank spreadsheet v0&#46;0&#46;0&#46;1 pre&#45;build architecture&#44; remaining findings and schema acceptance&#59; no workbook production without the separate gate&#46;; scope status current; work Blocked; integration Unintegrated; release Unreleased; revision 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
@@ -100,22 +106,12 @@ Current and historical claims only; no execution order or clearance.
 - [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — Not Participating; recorded membership Not Participating; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip 3a81d55c23850b089084d48a925b1765147379dd
   - [Latest decision](../workspace/memberships/mem_6adc8d90a69741879137fb6cfc740541.json) · basis excluded
 
-## Unresolved or requiring reconciliation (5)
+## Unresolved or requiring reconciliation (4)
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bace5e3651dff9ee460b85cbdfa28b378484cfac
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
   - Uncertainty: membership_not_evidenced
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Participating; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
-  - [Latest decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json) · basis current&#95;work
-  - Uncertainty: metadata_operation_reconciliation_required
-  - [Scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json): Filled research&#45;library v0&#46;0&#46;0&#46;1 planning and evidence reconciliation&#59; no accepted data edition&#46;; scope status outstanding; work Blocked; integration Unintegrated; release Unreleased; revision 93a79040916131d66c214d0d38266e90a6fca119
-    - [Scope status decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json)
-    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Accepted blank template required&#46;
-    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Seven filled readiness findings and production&#45;only acceptance controls remain open&#46;
-    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: 54 prior research offers have not been imported&#46;
-    - Earlier or unresolved scope next context: Once the template is accepted under its own gate&#44; reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance&#59; no import until authorized&#46;
-    - Recorded depends_on: [branch](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json)
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Integrated; tip def245737c883520792dab3bc8fd15290c361c5a
