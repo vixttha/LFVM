@@ -1,0 +1,64 @@
+{
+  "base": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+  "blockers": [
+    "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
+  ],
+  "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+  "context_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "description": "Reconcile the installed official .32 adoption and generated catalog indexes, preserving all 40 features and 18 ideas.",
+  "head": "def245737c883520792dab3bc8fd15290c361c5a",
+  "id": "scope_209925d9076c4a39b54464ae96830226",
+  "integration": "Unintegrated",
+  "next_context": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes.",
+  "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+  "relationships": [],
+  "release_condition": "Unreleased",
+  "release_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "work_condition": "Blocked"
+}

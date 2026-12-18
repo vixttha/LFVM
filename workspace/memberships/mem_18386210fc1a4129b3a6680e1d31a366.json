@@ -1,0 +1,36 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "current_work",
+  "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/8e53d402ea82dead8babb0a3c78412db70a4dcfe/branches/records/br_53ab3e1266234d009727fdba8a778f2f.json",
+      "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Provenistem",
+      "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+  "expected_tip": "def245737c883520792dab3bc8fd15290c361c5a",
+  "id": "mem_18386210fc1a4129b3a6680e1d31a366",
+  "previous_membership_id": null,
+  "reason": "Permanent .32 catalog (40 features, 18 ideas); native check/build passed but exact push CI failed because generated indexes drifted. Current owner-requested adoption maintenance is outstanding.",
+  "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [
+    "scope_209925d9076c4a39b54464ae96830226"
+  ],
+  "state": "Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}

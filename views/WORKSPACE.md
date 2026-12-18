@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 8e53d402ea82dead8babb0a3c78412db70a4dcfe
+Projection input head: 3c9a53103421d8e5fc390f6ef9308047a470b291
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;05&#46;483727&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;07&#46;738652&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -54,6 +54,10 @@ Participating: 0 | Recorded exclusions: 3 | Unresolved membership: 10
 No actionable implementation continuation is established by current recorded scopes.
 
 
+### Earlier obligations requiring reconciliation
+
+- [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) · [Earlier scope](../workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json) · revision def245737c883520792dab3bc8fd15290c361c5a — not a current assignment.
+
 ## Recorded relationships
 
 Current and historical claims only; no execution order or clearance.
@@ -83,8 +87,13 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
   - Uncertainty: membership_not_evidenced
-- [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip def245737c883520792dab3bc8fd15290c361c5a
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — Unresolved; recorded membership Participating; Blocked; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip def245737c883520792dab3bc8fd15290c361c5a
+  - [Latest decision](../workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json) · basis current&#95;work
+  - Uncertainty: metadata_operation_reconciliation_required
+  - [Scope](../workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json): Reconcile the installed official &#46;32 adoption and generated catalog indexes&#44; preserving all 40 features and 18 ideas&#46;; scope status outstanding; work Blocked; integration Unintegrated; release Unreleased; revision def245737c883520792dab3bc8fd15290c361c5a
+    - [Scope status decision](../workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json)
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Exact push CI failed git diff &#45;&#45;exit&#45;code after generating features&#47;INDEX&#46;md and ideas&#47;INDEX&#46;md&#46;
+    - Earlier or unresolved scope next context: Rebuild the existing indexes with the pinned native &#46;32 tooling&#44; verify native check&#47;build&#47;check and obtain an exact successful public runner without altering record bytes&#46;
 - [readme&#45;hq](../branches/records/br_a5494b84f37c487d80916563211efb9f.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Documentation; disposition Active; completion Complete; integration Unintegrated; tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
