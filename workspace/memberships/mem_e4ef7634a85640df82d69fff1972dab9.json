@@ -1,0 +1,36 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "current_work",
+  "branch_id": "br_140e2b366c0a43138f8ba47b260b442e",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/7f4be8b73da0a0586f5cabf580fb45a914e2fab6/branches/records/br_140e2b366c0a43138f8ba47b260b442e.json",
+      "revision": "7f4be8b73da0a0586f5cabf580fb45a914e2fab6",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for library-of-free-virtual-machines-spreadsheet-library",
+      "revision": "7f4be8b73da0a0586f5cabf580fb45a914e2fab6",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "7f4be8b73da0a0586f5cabf580fb45a914e2fab6",
+  "expected_tip": "93a79040916131d66c214d0d38266e90a6fca119",
+  "id": "mem_e4ef7634a85640df82d69fff1972dab9",
+  "previous_membership_id": null,
+  "reason": "Permanent research library consumer; pre-build checks pass, data v0.0.0.1 depends on accepted blank template. 54 researched offers are not imported records and no workbook exists.",
+  "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [
+    "scope_67292815baf944318f38c6657a1cf4ec"
+  ],
+  "state": "Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}

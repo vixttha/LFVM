@@ -1,0 +1,106 @@
+{
+  "base": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+  "blockers": [
+    "Accepted blank template required.",
+    "Seven filled readiness findings and production-only acceptance controls remain open.",
+    "54 prior research offers have not been imported."
+  ],
+  "branch_id": "br_140e2b366c0a43138f8ba47b260b442e",
+  "context_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/README.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/FOUNDATION-GATE.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/TEMPLATE-CONTRACT.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/PREPRODUCTION-QUALIFICATION.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45939474351",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "description": "Filled research-library v0.0.0.1 planning and evidence reconciliation; no accepted data edition.",
+  "head": "93a79040916131d66c214d0d38266e90a6fca119",
+  "id": "scope_67292815baf944318f38c6657a1cf4ec",
+  "integration": "Unintegrated",
+  "next_context": "Once the template is accepted under its own gate, reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance; no import until authorized.",
+  "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+  "relationships": [
+    {
+      "branch_id": "br_2611ae1ac402465489183c67e9bf5c73",
+      "evidence": {
+        "kind": "host_evidence",
+        "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+        "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/TEMPLATE-CONTRACT.md",
+        "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+        "source": "GitHub LFVM exact revision"
+      },
+      "kind": "depends_on"
+    }
+  ],
+  "release_condition": "Unreleased",
+  "release_evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/README.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/FOUNDATION-GATE.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/TEMPLATE-CONTRACT.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/93a79040916131d66c214d0d38266e90a6fca119/PREPRODUCTION-QUALIFICATION.md",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:21.035459+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45939474351",
+      "revision": "93a79040916131d66c214d0d38266e90a6fca119",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "work_condition": "Blocked"
+}

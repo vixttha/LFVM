@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 7f4be8b73da0a0586f5cabf580fb45a914e2fab6
+Projection input head: 6578b80108c1e46401d9291ae8eee4bc2e78436c
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;21&#46;035459&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;23&#46;249870&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -58,11 +58,15 @@ No actionable implementation continuation is established by current recorded sco
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — review recorded blockers; [scope](../workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json); exact recorded revision def245737c883520792dab3bc8fd15290c361c5a; verify current host state and authority before acting.
   - Recorded context (not permission): Rebuild the existing indexes with the pinned native &#46;32 tooling&#44; verify native check&#47;build&#47;check and obtain an exact successful public runner without altering record bytes&#46;
 
+### Earlier obligations requiring reconciliation
+
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) · [Earlier scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json) · revision 93a79040916131d66c214d0d38266e90a6fca119 — not a current assignment.
+
 ## Recorded relationships
 
 Current and historical claims only; no execution order or clearance.
 
-None recorded.
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — depends&#95;on — [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json); requires reconciliation; target Participating; [source scope and evidence](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json)
 
 ## Supported participating decisions (2)
 
@@ -102,8 +106,16 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
   - Uncertainty: membership_not_evidenced
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Participating; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
+  - [Latest decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json) · basis current&#95;work
+  - Uncertainty: metadata_operation_reconciliation_required
+  - [Scope](../workspace/scopes/scope_67292815baf944318f38c6657a1cf4ec.json): Filled research&#45;library v0&#46;0&#46;0&#46;1 planning and evidence reconciliation&#59; no accepted data edition&#46;; scope status outstanding; work Blocked; integration Unintegrated; release Unreleased; revision 93a79040916131d66c214d0d38266e90a6fca119
+    - [Scope status decision](../workspace/memberships/mem_e4ef7634a85640df82d69fff1972dab9.json)
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Accepted blank template required&#46;
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: Seven filled readiness findings and production&#45;only acceptance controls remain open&#46;
+    - Earlier or unresolved scope recorded blocker (reconcile) — not a current assignment; consult evidence and later authorized context: 54 prior research offers have not been imported&#46;
+    - Earlier or unresolved scope next context: Once the template is accepted under its own gate&#44; reconcile the seven readiness findings and map the prior 54 researched offers with verified provenance&#59; no import until authorized&#46;
+    - Recorded depends_on: [branch](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json)
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Unintegrated; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Integrated; tip def245737c883520792dab3bc8fd15290c361c5a
