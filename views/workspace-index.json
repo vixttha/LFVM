@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "fdc9b2cb240f07c981ad22786a05eddac3ef0ab9ed9218b83ab076f947de80e5",
+  "canonical_digest": "9625deacd0300f7f8d54c19236dcf4d716d769b152335d7d675d4c5a030795f7",
   "counts": {
     "not_participating": 7,
     "participating": 3,
@@ -8,7 +8,7 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:27.448838+00:00",
+  "generated_at": "2026-12-18T14:46:29.877730+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
@@ -1157,7 +1157,7 @@
   ],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "8015c836b19eb2c1e6bc1e6cbbce16d509ac0061",
+  "source_head": "c4e07a49ed0af75bdfe18596eaebe9e60cb5eaad",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -1227,24 +1227,58 @@
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
-      "decision": null,
-      "decision_path": null,
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+        "basis": "excluded",
+        "branch_id": "br_35dc8f50c4af465eb89cb907ecc08f09",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "host_evidence",
+            "recorded_at": "2026-12-18T14:46:27.448838+00:00",
+            "reference": "https://github.com/vixttha/LFVM/blob/8015c836b19eb2c1e6bc1e6cbbce16d509ac0061/branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json",
+            "revision": "8015c836b19eb2c1e6bc1e6cbbce16d509ac0061",
+            "source": "GitHub LFVM exact revision"
+          },
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-18T14:46:27.448838+00:00",
+            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for review/provenistem-032-legacy-qualified",
+            "revision": "8015c836b19eb2c1e6bc1e6cbbce16d509ac0061",
+            "source": "vixttha"
+          }
+        ],
+        "expected_head": "8015c836b19eb2c1e6bc1e6cbbce16d509ac0061",
+        "expected_tip": "def245737c883520792dab3bc8fd15290c361c5a",
+        "id": "mem_e96bafbad44840e6a60eb5575d2e4613",
+        "previous_membership_id": null,
+        "reason": "Historical qualified adoption snapshot shares the exact selected permanent Provenistem tip. Integrated here means the candidate is identical to the permanent branch, not merged to main or currently passing CI.",
+        "recorded_at": "2026-12-18T14:46:27.448838+00:00",
+        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+      },
+      "decision_path": "workspace/memberships/mem_e96bafbad44840e6a60eb5575d2e4613.json",
       "disposition": "Legacy",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
       "integration": "Integrated",
-      "membership_history": [],
+      "membership_history": [
+        "workspace/memberships/mem_e96bafbad44840e6a60eb5575d2e4613.json"
+      ],
       "name": "review/provenistem-032-legacy-qualified",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
       "purpose": "Audit",
       "record_path": "branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json",
-      "recorded_membership": "Unresolved",
+      "recorded_membership": "Not Participating",
       "reports": [],
       "scopes": [],
       "tip": "def245737c883520792dab3bc8fd15290c361c5a",
       "uncertainty": [
-        "membership_not_evidenced",
         "metadata_operation_reconciliation_required"
       ]
     }
