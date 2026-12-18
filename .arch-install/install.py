@@ -97,7 +97,9 @@ with tempfile.TemporaryDirectory() as temp:
     def publish(store, candidate, before):
         require(inventory(url)==before,"Remote changed immediately before publication")
         # Non-force push of exactly one ref. Never publish the whole isolated store.
-        git("-c","http.extraHeader=AUTHORIZATION: bearer "+os.environ["GH_TOKEN"],"--git-dir="+str(store.directory),"push",url,candidate+":refs/heads/A.R.C.H")
+        subprocess.run(["gh","auth","setup-git"],check=True)
+        os.environ["GIT_TERMINAL_PROMPT"]="0"
+        git("--git-dir="+str(store.directory),"push",url,candidate+":refs/heads/A.R.C.H")
         after={"default_branch":before["default_branch"],"refs":{**before["refs"],"A.R.C.H":candidate}}
         require(inventory(url)==after,"Publication unresolved: remote inventory changed; do not retry")
         return after
@@ -110,8 +112,8 @@ with tempfile.TemporaryDirectory() as temp:
     state=storage.load_tree(obs_store.tree(boot))
     snapshot=storage.collect_bare_observation(obs_store,provider_id=grant["provider_id"],repository=grant["repository"],expected_head=boot,include_activity=True)
     at=core.now()
-    # The native stage allocates the canonical branch identity; precompute once
-    # using the native allocator and bind other request fields to independent evidence.
+    # The native stage allocates the canonical branch identity; bind all other
+    # request fields to independently checked provider evidence.
     # No arbitrary role or operation is accepted. Branch ID is verified against
     # the one observed, system-only reserved ref by the native publisher.
     payload={"snapshot":snapshot,"inventory":boot_inventory,"policy":state["config/policy.json"]}
