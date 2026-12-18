@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 1adb482b3e674792d9009f1cb7728944099e6367
+Projection input head: 395be890f79458e4af6144dcce86ffc59cc614d4
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;08&#46;591845&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;10&#46;817633&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -96,7 +96,8 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Audit; disposition Legacy; completion Complete; integration Integrated; tip def245737c883520792dab3bc8fd15290c361c5a
   - Uncertainty: membership_not_evidenced
-- [Veraphify](../branches/records/br_6fac064886b04a2ea80356e03ab23d08.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip f92d9b623c51813bc627069eaad3e24273afadb1
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [Veraphify](../branches/records/br_6fac064886b04a2ea80356e03ab23d08.json) — Unresolved; recorded membership Not Participating; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip f92d9b623c51813bc627069eaad3e24273afadb1
+  - [Latest decision](../workspace/memberships/mem_950147fa20074a4eaf9957d35256b276.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip 3a81d55c23850b089084d48a925b1765147379dd
   - Uncertainty: membership_not_evidenced

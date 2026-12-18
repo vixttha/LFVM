@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;LFVM
 
-Projection input head: 1adb482b3e674792d9009f1cb7728944099e6367
+Projection input head: 395be890f79458e4af6144dcce86ffc59cc614d4
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;46&#58;08&#46;591845&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;10&#46;817633&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
