@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 4011e7ad15e9147f983cb0e58d732bc004b1229f
+Projection input head: 5274b5119513cb18fe4107687a9e3419a7e85e23
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;56&#46;759167&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;58&#46;898991&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -82,8 +82,9 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip b0b90208a795acb9de3127ab4d28194ec96b6d5f
   - Uncertainty: membership_not_evidenced
-- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Release; disposition Active; completion Incomplete; integration Unknown; tip de4503a783504dcdfc066482bfbf004e9b0287fe
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) — Unresolved; recorded membership Not Participating; Idle; present; purpose Release; disposition Active; completion Incomplete; integration Unknown; tip de4503a783504dcdfc066482bfbf004e9b0287fe
+  - [Latest decision](../workspace/memberships/mem_1ca93bac30d444688006b3055584eb9d.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip def245737c883520792dab3bc8fd15290c361c5a
   - Uncertainty: membership_not_evidenced
 - [readme&#45;hq](../branches/records/br_a5494b84f37c487d80916563211efb9f.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Documentation; disposition Active; completion Complete; integration Unintegrated; tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511
