@@ -1,0 +1,67 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Brand-Identity",
+    "presence": "present",
+    "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
+  },
+  "after_classification": {
+    "activity": "Idle",
+    "completion": "Incomplete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "Brand-Identity",
+    "presence": "present",
+    "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_7c13ebb7d3254f65a74e065bbbce2972",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:26.658108+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/b7c1880a27d88ae88f656efaa2946b1d3e499d2f/LFVM-CONTEXT.md",
+      "revision": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:26.658108+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/b7c1880a27d88ae88f656efaa2946b1d3e499d2f/LFVM-INSTALL.json",
+      "revision": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "3694b3b83e19832d44cd39b3c9277e4e7913c179",
+  "id": "evt_6f10b641dd854241b0c79a7faf8810d4",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent optional branding support kit installed; LFVM proposed name/positioning only, no accepted artwork or brand lock. No presently assigned brand work.",
+  "recorded_at": "2026-12-18T14:45:26.658108+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "98366ac93a9202b4e76f707624f2c6fc77b8619f",
+  "workspace_membership_id": null
+}
