@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 66975e9915717717eb76cd571ddd68e58165fb72
+Projection input head: 5264aef236ec9febeda69a36bbda48951437d38d
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;39&#46;624994&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;39&#46;910186&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -31,8 +31,9 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_613cd2b519224d5b91dafdebf698f3c6.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_4c338f46dd514d89bb13d8bebf5fa08e.json) — 7 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_31577537b85344bfa8e67bc58b84f497.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_4c338f46dd514d89bb13d8bebf5fa08e.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -86,7 +87,7 @@ None recorded.
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip def245737c883520792dab3bc8fd15290c361c5a
   - Uncertainty: membership_not_evidenced
 - [readme&#45;hq](../branches/records/br_a5494b84f37c487d80916563211efb9f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511
-  - Uncertainty: membership_not_evidenced
+  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b
   - Uncertainty: membership_not_evidenced
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip def245737c883520792dab3bc8fd15290c361c5a
