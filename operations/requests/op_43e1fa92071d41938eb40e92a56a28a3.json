@@ -1,0 +1,49 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; Veraphify lifecycle_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_6fac064886b04a2ea80356e03ab23d08",
+  "expected_head": "ad75cd0867bfda9a238b0a95eb0784e74298c665",
+  "expected_refs": {
+    "A.R.C.H": "ad75cd0867bfda9a238b0a95eb0784e74298c665",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "f92d9b623c51813bc627069eaad3e24273afadb1",
+  "expected_tree": "6ab2139c124925cd45fbf48724926e8d5b64d2d2",
+  "id": "op_43e1fa92071d41938eb40e92a56a28a3",
+  "kind": "metadata",
+  "name": "Veraphify",
+  "operation": "lifecycle_decision",
+  "payload_digest": "e95011ada7a498133e9ffb62b27565fa2f5f082cb1a0be570dc06b818bd7730d",
+  "planned_changes": [
+    {
+      "after": "584fc829c1ea1aa983a2fe7b101aa8faac7101d8",
+      "before": "931d8942f2ef22f6ad6adf9d52d57b2cfaba01c3",
+      "path": "branches/records/br_6fac064886b04a2ea80356e03ab23d08.json"
+    },
+    {
+      "after": "045bea1b6e5c797782547929b19f56cbd16bda4b",
+      "before": null,
+      "path": "history/events/evt_1e35f60f88814061be81e1410dacc816.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Permanent archive/evidence support kit and scoped repair passed; no eligible Graphify receipt or archive asserted. No current separate archive work.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:45:34.287916+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}
