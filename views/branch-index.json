@@ -64,7 +64,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 574,
+        "age_seconds": 576,
         "committed_at": "2026-12-18T14:35:50Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -153,7 +153,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 42,
+        "age_seconds": 44,
         "committed_at": "2026-12-18T09:44:42-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -222,7 +222,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1862605,
+        "age_seconds": 1862607,
         "committed_at": "2026-11-27T01:21:59Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -291,7 +291,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1851833,
+        "age_seconds": 1851835,
         "committed_at": "2026-11-26T23:21:31-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -360,7 +360,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1851838,
+        "age_seconds": 1851840,
         "committed_at": "2026-11-26T23:21:26-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -429,7 +429,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852820,
+        "age_seconds": 1852822,
         "committed_at": "2026-11-26T23:05:04-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -455,20 +455,21 @@
       "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f"
     },
     {
-      "activity": "Unknown",
+      "activity": "Idle",
       "attention": [
-        "metadata_operation_reconciliation_required"
+        "metadata_operation_reconciliation_required",
+        "recorded_incomplete"
       ],
       "bound_default_name": true,
-      "classification_provenance": "recorded_not_authenticated",
-      "completion": "Unknown",
+      "classification_provenance": "decision_recorded_not_authenticated",
+      "completion": "Incomplete",
       "context_status": "not_recorded",
       "current_presence": "present",
       "default_branch": true,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "first_seen": "2026-12-18T14:35:49.894706+00:00",
       "freshness": "fresh",
-      "historical_role": "Unknown",
+      "historical_role": "None",
       "history": [
         {
           "after": {
@@ -485,6 +486,86 @@
           "path": "history/events/evt_9a0f9444fef74f7e80f33df72380e36b.json",
           "recorded_at": "2026-12-18T14:35:49.894706+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "main",
+            "presence": "present",
+            "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+          },
+          "before": {
+            "name": "main",
+            "presence": "present",
+            "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+          },
+          "chronology": "occurrence_unavailable",
+          "decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "main",
+              "presence": "present",
+              "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+            },
+            "after_classification": {
+              "activity": "Idle",
+              "completion": "Incomplete",
+              "disposition": "Active",
+              "historical_role": "None",
+              "integration": "Unknown",
+              "purpose": "Release",
+              "restrictions": "Owner Approval Required"
+            },
+            "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+            "before": {
+              "name": "main",
+              "presence": "present",
+              "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+            },
+            "before_classification": {
+              "activity": "Unknown",
+              "completion": "Unknown",
+              "disposition": "Unknown",
+              "historical_role": "Unknown",
+              "integration": "Unknown",
+              "purpose": "Unknown",
+              "restrictions": "Unknown"
+            },
+            "branch_id": "br_47a77d16a2f64f9a804221f2139cf34c",
+            "corrects": null,
+            "dependency_review": null,
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-18T14:45:24.217109+00:00",
+                "reference": "https://github.com/vixttha/LFVM/blob/de4503a783504dcdfc066482bfbf004e9b0287fe/README.md",
+                "revision": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+                "source": "GitHub LFVM exact revision"
+              }
+            ],
+            "expected_head": "6f810791e449190bb9eaef6931e9adbdb4b720b1",
+            "id": "evt_dd6a6dea032d4cf88cbe1736d8579ba5",
+            "kind": "classification",
+            "lessons": null,
+            "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+            "occurred_at": null,
+            "preservation_plan": null,
+            "previous_lifecycle_id": null,
+            "reason": "Default product baseline contains only the project README; no LFVM release or owner-approved main integration. Excluded from unreleased workspace as baseline, not an active task.",
+            "recorded_at": "2026-12-18T14:45:24.217109+00:00",
+            "replacement_branch_id": null,
+            "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+            "retirement_id": null,
+            "schema_version": 1,
+            "tree": "d1a800420b2a36f49dba4e1cde087891563cdd18",
+            "workspace_membership_id": null
+          },
+          "id": "evt_dd6a6dea032d4cf88cbe1736d8579ba5",
+          "kind": "classification",
+          "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+          "occurred_at": null,
+          "path": "history/events/evt_dd6a6dea032d4cf88cbe1736d8579ba5.json",
+          "recorded_at": "2026-12-18T14:45:24.217109+00:00",
+          "source": "git:bare"
         }
       ],
       "id": "br_47a77d16a2f64f9a804221f2139cf34c",
@@ -500,7 +581,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1865175,
+        "age_seconds": 1865177,
         "committed_at": "2026-11-26T19:39:09-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -511,12 +592,12 @@
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
-      "purpose": "Unknown",
+      "purpose": "Release",
       "record_path": "branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json",
       "relationship_status": "not_evaluated",
       "reports": [],
       "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-      "restrictions": "Unknown",
+      "restrictions": "Owner Approval Required",
       "schema_version": 1,
       "source_reference": {
         "commit": "de4503a783504dcdfc066482bfbf004e9b0287fe",
@@ -570,7 +651,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 798214,
+        "age_seconds": 798216,
         "committed_at": "2026-12-09T09:01:50Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -639,7 +720,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852841,
+        "age_seconds": 1852843,
         "committed_at": "2026-11-26T23:04:43-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -708,7 +789,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 798226,
+        "age_seconds": 798228,
         "committed_at": "2026-12-09T04:01:38-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -777,7 +858,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 798214,
+        "age_seconds": 798216,
         "committed_at": "2026-12-09T09:01:50Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -846,7 +927,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852846,
+        "age_seconds": 1852848,
         "committed_at": "2026-11-26T23:04:38-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -915,7 +996,7 @@
       "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1862660,
+        "age_seconds": 1862662,
         "committed_at": "2026-11-27T01:21:04Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -941,7 +1022,7 @@
       "tip": "3a81d55c23850b089084d48a925b1765147379dd"
     }
   ],
-  "canonical_digest": "eb48fd12a29b3bc68e2b52aeee4e4e34dee2df48b15fb26901df9f3a18ab4d11",
+  "canonical_digest": "bba7127b1928dff649adbf2dd61afe2826fcf51a0302d6e17e0ca031fa8679d2",
   "counts": {
     "absent": 0,
     "present": 13,
@@ -950,11 +1031,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:24.217109+00:00",
+  "generated_at": "2026-12-18T14:45:26.190243+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 15,
-    "latest_event_path": "history/events/evt_90deb6b0fdbf444eb9521fa6d920af8c.json",
+    "history_count": 16,
+    "latest_event_path": "history/events/evt_dd6a6dea032d4cf88cbe1736d8579ba5.json",
     "latest_receipt_path": null,
     "latest_request_path": "operations/requests/op_bc40c6ffa2e840b79bc6a7e2733a3f1a.json",
     "pending": [
@@ -1053,7 +1134,7 @@
   },
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "6f810791e449190bb9eaef6931e9adbdb4b720b1",
+  "source_head": "b458aca7314f094f01aeb62713b2a81bd4490390",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

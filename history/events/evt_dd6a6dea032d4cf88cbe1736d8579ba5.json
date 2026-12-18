@@ -1,0 +1,60 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+  },
+  "after_classification": {
+    "activity": "Idle",
+    "completion": "Incomplete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unknown",
+    "purpose": "Release",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "main",
+    "presence": "present",
+    "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_47a77d16a2f64f9a804221f2139cf34c",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:24.217109+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/de4503a783504dcdfc066482bfbf004e9b0287fe/README.md",
+      "revision": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "6f810791e449190bb9eaef6931e9adbdb4b720b1",
+  "id": "evt_dd6a6dea032d4cf88cbe1736d8579ba5",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Default product baseline contains only the project README; no LFVM release or owner-approved main integration. Excluded from unreleased workspace as baseline, not an active task.",
+  "recorded_at": "2026-12-18T14:45:24.217109+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "d1a800420b2a36f49dba4e1cde087891563cdd18",
+  "workspace_membership_id": null
+}
