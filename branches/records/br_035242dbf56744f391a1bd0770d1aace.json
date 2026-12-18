@@ -7,8 +7,8 @@
   "id": "br_035242dbf56744f391a1bd0770d1aace",
   "identity_state": "observed",
   "integration": "Unknown",
-  "last_observation": "obs_e897f9270adf46318d17229ee2ba0dee",
-  "last_seen": "2026-12-18T14:35:49.894706+00:00",
+  "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "last_seen": "2026-12-18T14:45:22.825894+00:00",
   "name": "arch-install/v0.0.1.8-lfvm",
   "possible_predecessors": [],
   "presence": "present",
@@ -18,5 +18,5 @@
   "restrictions": "Unknown",
   "schema_version": 1,
   "system_branch": false,
-  "tip": "7962a0ac168c90202fcf8184efa08a215e67ca42"
+  "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
 }

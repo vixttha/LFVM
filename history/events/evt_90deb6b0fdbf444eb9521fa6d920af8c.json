@@ -1,0 +1,19 @@
+{
+  "after": {
+    "name": "arch-install/v0.0.1.8-lfvm",
+    "presence": "present",
+    "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
+  },
+  "before": {
+    "name": "arch-install/v0.0.1.8-lfvm",
+    "presence": "present",
+    "tip": "7962a0ac168c90202fcf8184efa08a215e67ca42"
+  },
+  "branch_id": "br_035242dbf56744f391a1bd0770d1aace",
+  "id": "evt_90deb6b0fdbf444eb9521fa6d920af8c",
+  "kind": "tip_changed",
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "recorded_at": "2026-12-18T14:45:22.825894+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1
+}

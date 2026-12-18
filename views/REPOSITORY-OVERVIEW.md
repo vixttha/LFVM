@@ -4,19 +4,19 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;LFVM
 
-Projection input head: 49db99f1778ba3b4efdf491164f209c5b8d2955c
+Projection input head: bace5e3651dff9ee460b85cbdfa28b378484cfac
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;35&#58;49&#46;894706&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
 Observation source: git&#58;bare
 
-Last attempted observation: 2026&#45;12&#45;18T14&#58;35&#58;49&#46;894706&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;18T14&#58;35&#58;49&#46;894706&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00&#58;00
 
 [Workspace Branch Coordination](WORKSPACE.md) · [Machine-readable index](branch-index.json)
 
@@ -32,7 +32,7 @@ Known identities: 13 | Present: 13 | Absent: 0 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_d42412f1cfc84a4a9955e2d757a3ba2a.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_90deb6b0fdbf444eb9521fa6d920af8c.json) — use the branch record and machine-readable index to select other events.
 
 ## Lifecycle investigation
 
@@ -40,9 +40,9 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 13. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 15. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
-[Latest observation receipt](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json)
+[Latest observation receipt](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json)
 
 
 Observation configuration: manual | External triggering: not established by saved view
@@ -76,54 +76,54 @@ Each identity appears once below. Open its record or context for detail; exact o
 - [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) (canonical system branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 49db99f1778ba3b4efdf491164f209c5b8d2955c · [discovered](../history/events/evt_1f66a79229bc43548e76c131ea22964f.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip bace5e3651dff9ee460b85cbdfa28b378484cfac · [tip_changed](../history/events/evt_7539cf52785c4460affcbff209aa3e04.json) · 2 event(s)
 - [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 7962a0ac168c90202fcf8184efa08a215e67ca42 · [discovered](../history/events/evt_d42412f1cfc84a4a9955e2d757a3ba2a.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b · [tip_changed](../history/events/evt_90deb6b0fdbf444eb9521fa6d920af8c.json) · 2 event(s)
 - [Brand&#45;Identity](../branches/records/br_7c13ebb7d3254f65a74e065bbbce2972.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip b7c1880a27d88ae88f656efaa2946b1d3e499d2f · [discovered](../history/events/evt_455b83ed4cb247b1870fd2c392e5c4cf.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip b7c1880a27d88ae88f656efaa2946b1d3e499d2f · [discovered](../history/events/evt_455b83ed4cb247b1870fd2c392e5c4cf.json) · 1 event(s)
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 93a79040916131d66c214d0d38266e90a6fca119 · [discovered](../history/events/evt_93d7459d6e2240f59ba4beb7a9df3283.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 93a79040916131d66c214d0d38266e90a6fca119 · [discovered](../history/events/evt_93d7459d6e2240f59ba4beb7a9df3283.json) · 1 event(s)
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 · [discovered](../history/events/evt_66812764a61c4776ba622faa4cc5f9ff.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 · [discovered](../history/events/evt_66812764a61c4776ba622faa4cc5f9ff.json) · 1 event(s)
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip b0b90208a795acb9de3127ab4d28194ec96b6d5f · [discovered](../history/events/evt_07f8298868394885bf8303a22e7e9af5.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip b0b90208a795acb9de3127ab4d28194ec96b6d5f · [discovered](../history/events/evt_07f8298868394885bf8303a22e7e9af5.json) · 1 event(s)
 - [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip de4503a783504dcdfc066482bfbf004e9b0287fe · [discovered](../history/events/evt_9a0f9444fef74f7e80f33df72380e36b.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip de4503a783504dcdfc066482bfbf004e9b0287fe · [discovered](../history/events/evt_9a0f9444fef74f7e80f33df72380e36b.json) · 1 event(s)
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip def245737c883520792dab3bc8fd15290c361c5a · [discovered](../history/events/evt_82d2271eeaf94726872165120415e2e1.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip def245737c883520792dab3bc8fd15290c361c5a · [discovered](../history/events/evt_82d2271eeaf94726872165120415e2e1.json) · 1 event(s)
 - [readme&#45;hq](../branches/records/br_a5494b84f37c487d80916563211efb9f.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511 · [discovered](../history/events/evt_229a3f432482471895566bc61cc7f318.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511 · [discovered](../history/events/evt_229a3f432482471895566bc61cc7f318.json) · 1 event(s)
 - [review&#47;provenistem&#45;032&#45;legacy&#45;adoption](../branches/records/br_886af85cbad647248f51e10d0937479b.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b · [discovered](../history/events/evt_23938b4cb6f043579908b165cf9b94d8.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 1f3fa43e0f1423156d9512b59c4fde60e4b4843b · [discovered](../history/events/evt_23938b4cb6f043579908b165cf9b94d8.json) · 1 event(s)
 - [review&#47;provenistem&#45;032&#45;legacy&#45;qualified](../branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip def245737c883520792dab3bc8fd15290c361c5a · [discovered](../history/events/evt_b030cd06a92749a4b2b2bba283042e6a.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip def245737c883520792dab3bc8fd15290c361c5a · [discovered](../history/events/evt_b030cd06a92749a4b2b2bba283042e6a.json) · 1 event(s)
 - [Veraphify](../branches/records/br_6fac064886b04a2ea80356e03ab23d08.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip f92d9b623c51813bc627069eaad3e24273afadb1 · [discovered](../history/events/evt_22b09f6cea554896bfcccfcd0bba8c2c.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip f92d9b623c51813bc627069eaad3e24273afadb1 · [discovered](../history/events/evt_22b09f6cea554896bfcccfcd0bba8c2c.json) · 1 event(s)
 - [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_e897f9270adf46318d17229ee2ba0dee.json) · tip 3a81d55c23850b089084d48a925b1765147379dd · [discovered](../history/events/evt_511797c5b00449848b208aee2bb9a596.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 3a81d55c23850b089084d48a925b1765147379dd · [discovered](../history/events/evt_511797c5b00449848b208aee2bb9a596.json) · 1 event(s)
 
 Each row links to the latest branch receipt and most recent event; the machine-readable index lists every recorded event and its evidence. Recorded classifications are not authenticated decisions.

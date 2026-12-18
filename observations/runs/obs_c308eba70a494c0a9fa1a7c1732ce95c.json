@@ -1,0 +1,92 @@
+{
+  "coverage": "complete",
+  "expected_head": "bace5e3651dff9ee460b85cbdfa28b378484cfac",
+  "id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-18T14:35:50Z",
+        "tip": "bace5e3651dff9ee460b85cbdfa28b378484cfac"
+      },
+      "Brand-Identity": {
+        "committed_at": "2026-11-27T01:21:59Z",
+        "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
+      },
+      "Lydite-Test-Vault": {
+        "committed_at": "2026-11-26T23:05:04-05:00",
+        "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-09T09:01:50Z",
+        "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+      },
+      "Veraphify": {
+        "committed_at": "2026-11-26T23:04:38-05:00",
+        "tip": "f92d9b623c51813bc627069eaad3e24273afadb1"
+      },
+      "Version-Issues-Hub": {
+        "committed_at": "2026-11-27T01:21:04Z",
+        "tip": "3a81d55c23850b089084d48a925b1765147379dd"
+      },
+      "arch-install/v0.0.1.8-lfvm": {
+        "committed_at": "2026-12-18T09:44:42-05:00",
+        "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
+      },
+      "library-of-free-virtual-machines-spreadsheet-library": {
+        "committed_at": "2026-11-26T23:21:31-05:00",
+        "tip": "93a79040916131d66c214d0d38266e90a6fca119"
+      },
+      "library-of-free-virtual-machines-spreadsheet-template": {
+        "committed_at": "2026-11-26T23:21:26-05:00",
+        "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9"
+      },
+      "main": {
+        "committed_at": "2026-11-26T19:39:09-05:00",
+        "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+      },
+      "readme-hq": {
+        "committed_at": "2026-11-26T23:04:43-05:00",
+        "tip": "46ab6fad67857df1d44ec2c381ed69fedf6b8511"
+      },
+      "review/provenistem-032-legacy-adoption": {
+        "committed_at": "2026-12-09T04:01:38-05:00",
+        "tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b"
+      },
+      "review/provenistem-032-legacy-qualified": {
+        "committed_at": "2026-12-09T09:01:50Z",
+        "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+      }
+    },
+    "completed_at": "2026-12-18T14:45:22.825825+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "isolated bare Git heads; authority: https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; fresh inventory; verified owner-triggered GitHub Actions run 50318609182/1; actor: vixttha; request digest: 5687acf2687fc0b7a0115cb5468ae348f6c52c3bdb591c1b97500515d4fb4f1b",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-18T14:45:22.786188+00:00"
+  },
+  "recorded_at": "2026-12-18T14:45:22.825894+00:00",
+  "refs": {
+    "A.R.C.H": "bace5e3651dff9ee460b85cbdfa28b378484cfac",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "source": "git:bare"
+}
