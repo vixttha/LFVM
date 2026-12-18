@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 87c8f12ffe3b8c530f394e0dd2e0b31914b797f0
+Projection input head: 3d92f2d99e2b16c1ffbadf1afa545da154271ee1
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;42&#46;619924&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;44&#46;806365&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_afa4f34588914a5a9afb8ba6bdd7c3ef.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_b2f3f20bd05844e0911e9cd6fffcf506.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_bd8c64308ad74868ba7f5cac17160a0e.json) — 8 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 7 · [Latest recorded receipt](../operations/receipts/op_963bf608b87548eaa93c730b95a9ce5e.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_bd8c64308ad74868ba7f5cac17160a0e.json) — pending; inspect actual readback; never redispatch automatically.
@@ -78,7 +78,7 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 93a79040916131d66c214d0d38266e90a6fca119
   - Uncertainty: membership_not_evidenced
-- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
+- [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip b0b90208a795acb9de3127ab4d28194ec96b6d5f
   - Uncertainty: membership_not_evidenced

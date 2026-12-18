@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "3529b400b16a4f053010c709bfeab630e760c4543d7795b1efcebf6a9b3b0431",
+  "canonical_digest": "de99d429a1478c7ac348099e783085eab00e1f4bc7246b034a900b685be53287",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:42.619924+00:00",
+  "generated_at": "2026-12-18T14:45:44.806365+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 22,
-    "latest_event_path": "history/events/evt_afa4f34588914a5a9afb8ba6bdd7c3ef.json",
+    "history_count": 23,
+    "latest_event_path": "history/events/evt_b2f3f20bd05844e0911e9cd6fffcf506.json",
     "latest_receipt_path": "operations/receipts/op_963bf608b87548eaa93c730b95a9ce5e.json",
     "latest_request_path": "operations/requests/op_bd8c64308ad74868ba7f5cac17160a0e.json",
     "pending": [
@@ -113,7 +113,7 @@
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "87c8f12ffe3b8c530f394e0dd2e0b31914b797f0",
+  "source_head": "3d92f2d99e2b16c1ffbadf1afa545da154271ee1",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -233,25 +233,25 @@
       ]
     },
     {
-      "activity": "Unknown",
+      "activity": "Blocked",
       "authority_status": "external_verification_required",
       "branch_context": null,
       "branch_id": "br_2611ae1ac402465489183c67e9bf5c73",
-      "completion": "Unknown",
+      "completion": "Incomplete",
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
-      "integration": "Unknown",
+      "integration": "Unintegrated",
       "membership_history": [],
       "name": "library-of-free-virtual-machines-spreadsheet-template",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Unknown",
+      "purpose": "Feature",
       "record_path": "branches/records/br_2611ae1ac402465489183c67e9bf5c73.json",
       "recorded_membership": "Unresolved",
       "reports": [],

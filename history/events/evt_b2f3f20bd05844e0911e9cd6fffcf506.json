@@ -1,0 +1,81 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "library-of-free-virtual-machines-spreadsheet-template",
+    "presence": "present",
+    "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9"
+  },
+  "after_classification": {
+    "activity": "Blocked",
+    "completion": "Incomplete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Feature",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "library-of-free-virtual-machines-spreadsheet-template",
+    "presence": "present",
+    "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_2611ae1ac402465489183c67e9bf5c73",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:42.619924+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/README.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:42.619924+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/FOUNDATION-GATE.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:42.619924+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/60b0841bedfc592fcf77ede4a7dd63a978a42fd9/PREPRODUCTION-QUALIFICATION.md",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:42.619924+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45939466420",
+      "revision": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "87c8f12ffe3b8c530f394e0dd2e0b31914b797f0",
+  "id": "evt_b2f3f20bd05844e0911e9cd6fffcf506",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent blank template producer; pre-build checks pass, but 28 architectural findings and owner-approved schema/release controls remain pending; actual workbook does not exist.",
+  "recorded_at": "2026-12-18T14:45:42.619924+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "5cbb02f214af9f3be7050adf6ead81191c7d2efb",
+  "workspace_membership_id": null
+}
