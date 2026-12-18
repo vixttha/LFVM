@@ -1,28 +1,22 @@
 {
-  "canonical_digest": "408d70b2870b61b43c4006d04cfbe59ddf36ee8ca5247f227107924382311527",
+  "canonical_digest": "61cf7b24515e147913302a4265f8fe3919f956aebc464321d95923ef9405f4c5",
   "counts": {
     "not_participating": 3,
-    "participating": 0,
-    "unresolved": 10
+    "participating": 1,
+    "unresolved": 9
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:07.738652+00:00",
+  "generated_at": "2026-12-18T14:46:08.189869+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
     "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
-    "latest_receipt_path": "operations/receipts/op_425440e70cc14a53878835685e2f0b85.json",
+    "latest_receipt_path": "operations/receipts/op_cddb4dc557e9493f891c209779329844.json",
     "latest_request_path": "operations/requests/op_7c6bf0017f1343e49aa7101c5a2f6ad8.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_7c6bf0017f1343e49aa7101c5a2f6ad8.json"
-      }
-    ],
-    "receipt_count": 15,
+    "pending": [],
+    "receipt_count": 16,
     "request_count": 16
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
@@ -295,12 +289,188 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
-  "participating": [],
+  "participating": [
+    {
+      "activity": "Blocked",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+      "completion": "Incomplete",
+      "context_status": "not_recorded",
+      "continuation": [
+        {
+          "authorization_required": true,
+          "blockers": [
+            "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
+          ],
+          "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+          "decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
+          "evidence": [
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            }
+          ],
+          "execution_authorized": false,
+          "next_context": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes.",
+          "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+          "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+          "scope_path": "workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json",
+          "status": "review_recorded_blockers",
+          "work_condition": "Blocked"
+        }
+      ],
+      "current_presence": "present",
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+        "basis": "current_work",
+        "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "host_evidence",
+            "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+            "reference": "https://github.com/vixttha/LFVM/blob/8e53d402ea82dead8babb0a3c78412db70a4dcfe/branches/records/br_53ab3e1266234d009727fdba8a778f2f.json",
+            "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+            "source": "GitHub LFVM exact revision"
+          },
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Provenistem",
+            "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+            "source": "vixttha"
+          }
+        ],
+        "expected_head": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
+        "expected_tip": "def245737c883520792dab3bc8fd15290c361c5a",
+        "id": "mem_18386210fc1a4129b3a6680e1d31a366",
+        "previous_membership_id": null,
+        "reason": "Permanent .32 catalog (40 features, 18 ideas); native check/build passed but exact push CI failed because generated indexes drifted. Current owner-requested adoption maintenance is outstanding.",
+        "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+        "schema_version": 1,
+        "scope_ids": [
+          "scope_209925d9076c4a39b54464ae96830226"
+        ],
+        "state": "Participating",
+        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+      },
+      "decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
+      "disposition": "Active",
+      "effective_membership": "Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unintegrated",
+      "membership_history": [
+        "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json"
+      ],
+      "name": "Provenistem",
+      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+      "purpose": "Infrastructure",
+      "record_path": "branches/records/br_53ab3e1266234d009727fdba8a778f2f.json",
+      "recorded_membership": "Participating",
+      "reports": [],
+      "scopes": [
+        {
+          "base": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+          "blockers": [
+            "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
+          ],
+          "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+          "context_evidence": [
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            }
+          ],
+          "description": "Reconcile the installed official .32 adoption and generated catalog indexes, preserving all 40 features and 18 ideas.",
+          "head": "def245737c883520792dab3bc8fd15290c361c5a",
+          "id": "scope_209925d9076c4a39b54464ae96830226",
+          "integration": "Unintegrated",
+          "next_context": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes.",
+          "outstanding": true,
+          "path": "workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json",
+          "provider_evidence": null,
+          "provider_evidence_status": "unavailable",
+          "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+          "relationships": [],
+          "release_condition": "Unreleased",
+          "release_evidence": [
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            },
+            {
+              "kind": "host_evidence",
+              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
+              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+              "source": "GitHub LFVM exact revision"
+            }
+          ],
+          "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+          "schema_version": 1,
+          "scope_status": "current",
+          "scope_status_decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
+          "selected": true,
+          "work_condition": "Blocked"
+        }
+      ],
+      "tip": "def245737c883520792dab3bc8fd15290c361c5a",
+      "uncertainty": []
+    }
+  ],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "3c9a53103421d8e5fc390f6ef9308047a470b291",
+  "source_head": "3937dda91f70fb828cab5e84967b0c24357d8e1e",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -417,183 +587,6 @@
       "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
       "uncertainty": [
         "membership_not_evidenced"
-      ]
-    },
-    {
-      "activity": "Blocked",
-      "authority_status": "external_verification_required",
-      "branch_context": null,
-      "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
-      "completion": "Incomplete",
-      "context_status": "not_recorded",
-      "continuation": [
-        {
-          "authorization_required": true,
-          "blockers": [
-            "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
-          ],
-          "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
-          "decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
-          "evidence": [
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            }
-          ],
-          "execution_authorized": false,
-          "next_context": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes.",
-          "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-          "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-          "scope_path": "workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json",
-          "status": "reconcile_prior_or_unresolved",
-          "work_condition": "Blocked"
-        }
-      ],
-      "current_presence": "present",
-      "decision": {
-        "actor": "vixttha",
-        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
-        "basis": "current_work",
-        "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
-        "decision_status": "accepted",
-        "evidence": [
-          {
-            "kind": "host_evidence",
-            "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-            "reference": "https://github.com/vixttha/LFVM/blob/8e53d402ea82dead8babb0a3c78412db70a4dcfe/branches/records/br_53ab3e1266234d009727fdba8a778f2f.json",
-            "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
-            "source": "GitHub LFVM exact revision"
-          },
-          {
-            "kind": "owner_declaration",
-            "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Provenistem",
-            "revision": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
-            "source": "vixttha"
-          }
-        ],
-        "expected_head": "8e53d402ea82dead8babb0a3c78412db70a4dcfe",
-        "expected_tip": "def245737c883520792dab3bc8fd15290c361c5a",
-        "id": "mem_18386210fc1a4129b3a6680e1d31a366",
-        "previous_membership_id": null,
-        "reason": "Permanent .32 catalog (40 features, 18 ideas); native check/build passed but exact push CI failed because generated indexes drifted. Current owner-requested adoption maintenance is outstanding.",
-        "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-        "schema_version": 1,
-        "scope_ids": [
-          "scope_209925d9076c4a39b54464ae96830226"
-        ],
-        "state": "Participating",
-        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
-      },
-      "decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
-      "disposition": "Active",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unintegrated",
-      "membership_history": [
-        "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json"
-      ],
-      "name": "Provenistem",
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Infrastructure",
-      "record_path": "branches/records/br_53ab3e1266234d009727fdba8a778f2f.json",
-      "recorded_membership": "Participating",
-      "reports": [],
-      "scopes": [
-        {
-          "base": "de4503a783504dcdfc066482bfbf004e9b0287fe",
-          "blockers": [
-            "Exact push CI failed git diff --exit-code after generating features/INDEX.md and ideas/INDEX.md."
-          ],
-          "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
-          "context_evidence": [
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            }
-          ],
-          "description": "Reconcile the installed official .32 adoption and generated catalog indexes, preserving all 40 features and 18 ideas.",
-          "head": "def245737c883520792dab3bc8fd15290c361c5a",
-          "id": "scope_209925d9076c4a39b54464ae96830226",
-          "integration": "Unintegrated",
-          "next_context": "Rebuild the existing indexes with the pinned native .32 tooling, verify native check/build/check and obtain an exact successful public runner without altering record bytes.",
-          "outstanding": true,
-          "path": "workspace/scopes/scope_209925d9076c4a39b54464ae96830226.json",
-          "provider_evidence": null,
-          "provider_evidence_status": "unavailable",
-          "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-          "relationships": [],
-          "release_condition": "Unreleased",
-          "release_evidence": [
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            },
-            {
-              "kind": "host_evidence",
-              "recorded_at": "2026-12-18T14:46:05.483727+00:00",
-              "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
-              "revision": "def245737c883520792dab3bc8fd15290c361c5a",
-              "source": "GitHub LFVM exact revision"
-            }
-          ],
-          "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-          "schema_version": 1,
-          "scope_status": "outstanding",
-          "scope_status_decision_path": "workspace/memberships/mem_18386210fc1a4129b3a6680e1d31a366.json",
-          "selected": true,
-          "work_condition": "Blocked"
-        }
-      ],
-      "tip": "def245737c883520792dab3bc8fd15290c361c5a",
-      "uncertainty": [
-        "metadata_operation_reconciliation_required"
       ]
     },
     {
