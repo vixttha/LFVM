@@ -10,7 +10,8 @@
     "IDEA-000002"
   ],
   "acceptance_criteria": [
-    "Preserve units and configuration boundaries without combining incompatible profiles."
+    "Preserve units and configuration boundaries without combining incompatible profiles.",
+    "Store architecture, processor count, usable memory, storage capacity and persistence in one pinned resource profile with units."
   ],
   "testing": {
     "status": "untested"

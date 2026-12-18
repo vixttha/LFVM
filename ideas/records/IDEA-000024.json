@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000024",
+  "title": "Provider-neutral agent access",
+  "summary": "Expose accepted resource facts through a read-only structured interface with explicit unknowns.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-authorized LFVM Phase 0 consolidated catalog, December 18 2026 (planning only)."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "high",
+  "complexity": "high",
+  "categories": [
+    "agent-access"
+  ],
+  "benefits": [
+    "Expose accepted resource facts through a read-only structured interface with explicit unknowns."
+  ],
+  "risks": [
+    "Agents may mistake an old snapshot for live availability."
+  ],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000015"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing LFVM library policy is design context, not delivery evidence.",
+      "repository": "vixttha/LFVM",
+      "commit": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "path": "LIBRARY-LAWS.md"
+    }
+  ]
+}

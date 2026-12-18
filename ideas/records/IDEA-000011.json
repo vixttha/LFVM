@@ -22,11 +22,13 @@
     "Enables longitudinal comparison and change explanations"
   ],
   "risks": [
-    "History can mislead if shown as current data"
+    "History can mislead if shown as current data",
+    "Retain previous offers and effective windows; only accepted current views are eligible for current recommendations."
   ],
   "related_ideas": [
     "IDEA-000004",
-    "IDEA-000010"
+    "IDEA-000010",
+    "IDEA-000020"
   ],
   "evidence": [
     {

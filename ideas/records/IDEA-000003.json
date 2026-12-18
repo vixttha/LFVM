@@ -22,12 +22,15 @@
     "Reuses canonical provider data without duplicate editing"
   ],
   "risks": [
-    "Stale exports or unapproved schema changes could mislead users"
+    "Stale exports or unapproved schema changes could mislead users",
+    "The public UI consumes accepted, versioned spreadsheet exports; private usage belongs to a separate data path."
   ],
   "related_ideas": [
     "IDEA-000002",
     "IDEA-000015",
-    "IDEA-000016"
+    "IDEA-000016",
+    "IDEA-000024",
+    "IDEA-000028"
   ],
   "evidence": [
     {

@@ -11,7 +11,8 @@
     "IDEA-000008"
   ],
   "acceptance_criteria": [
-    "Show distinct allowances, fees, evidence and unknowns without a misleading common score."
+    "Show distinct allowances, fees, evidence and unknowns without a misleading common score.",
+    "Compare current fee and allowance terms visibly; saved comparison references retain the data edition."
   ],
   "testing": {
     "status": "untested"

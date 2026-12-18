@@ -12,7 +12,8 @@
     "IDEA-000011"
   ],
   "acceptance_criteria": [
-    "Expired or stale evidence cannot qualify a current verified claim."
+    "Expired or stale evidence cannot qualify a current verified claim.",
+    "Use review dates and effective intervals; stale or contradicted claims cannot qualify current verified results."
   ],
   "testing": {
     "status": "untested"

@@ -22,11 +22,14 @@
     "Enables independent tools and web consumers"
   ],
   "risks": [
-    "Derived data can drift from canonical releases"
+    "Derived data can drift from canonical releases",
+    "Publish versioned resource passports and offline snapshots only from accepted data, with revision and evidence provenance."
   ],
   "related_ideas": [
     "IDEA-000001",
-    "IDEA-000003"
+    "IDEA-000003",
+    "IDEA-000024",
+    "IDEA-000027"
   ],
   "evidence": [
     {

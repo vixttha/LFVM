@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Reject executable imports, unsafe URLs and private data",
-    "require publication review."
+    "require publication review.",
+    "Reject unsafe cells, private data, or sources without redistribution rights; publish only reviewed, accepted bytes."
   ],
   "testing": {
     "status": "untested"
@@ -24,6 +25,13 @@
       "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
       "source_path": "WORKBOOK-SAFETY-BOUNDARY.md",
       "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/WORKBOOK-SAFETY-BOUNDARY.md"
+    },
+    {
+      "kind": "other",
+      "claim": "Existing foundation controls constrain planning and do not prove implementation or acceptance.",
+      "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
+      "source_path": "FOUNDATION-GATE.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/FOUNDATION-GATE.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

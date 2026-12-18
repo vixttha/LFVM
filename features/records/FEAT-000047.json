@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000047",
+  "title": "Reusable workload requirement profiles",
+  "summary": "Give workloads versioned, provider-neutral hardware, runtime, software, and data requirements.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000021",
+    "IDEA-000008",
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Required versus optional constraints and incompatible profiles are explicit; the profile can be reused without copying provider assumptions."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Design constraints only; not evidence that this feature is implemented.",
+      "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "source_path": "LIBRARY-LAWS.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

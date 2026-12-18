@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Alerts use user-approved settings and documented dates",
-    "stale balances are labeled."
+    "stale balances are labeled.",
+    "Alerts must use opt-in rules, dated balance evidence, and explicit unknown or stale states; no estimated alert is presented as a verified threshold crossing."
   ],
   "testing": {
     "status": "untested"

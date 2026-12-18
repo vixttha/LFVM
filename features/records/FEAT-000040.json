@@ -12,7 +12,8 @@
     "IDEA-000016"
   ],
   "acceptance_criteria": [
-    "Require consent, scoped credentials, manual fallback and explicit source/refresh metadata."
+    "Require consent, scoped credentials, manual fallback and explicit source/refresh metadata.",
+    "Keep integrations consented, scoped and read-only; revocation stops refresh, and manual import works without provider credentials."
   ],
   "testing": {
     "status": "untested"

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000046",
+  "title": "Availability and reliability observations",
+  "summary": "Record dated observations about queues, availability, and interruptions separately from provider claims.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000020",
+    "IDEA-000013",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Each observation includes scope, time, method, and uncertainty; insufficient evidence never yields an uptime guarantee."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Design constraints only; not evidence that this feature is implemented.",
+      "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "source_path": "LIBRARY-LAWS.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

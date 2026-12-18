@@ -44,3 +44,27 @@
 | [FEAT-000038](records/FEAT-000038.json) | Provider change monitoring | proposed | not\_planned |
 | [FEAT-000039](records/FEAT-000039.json) | Community discovery submission and review | proposed | not\_planned |
 | [FEAT-000040](records/FEAT-000040.json) | Authorized provider usage integrations | proposed | not\_planned |
+| [FEAT-000041](records/FEAT-000041.json) | Systematic provider and offer discovery | proposed | not\_planned |
+| [FEAT-000042](records/FEAT-000042.json) | Eligibility and geographic restrictions | proposed | not\_planned |
+| [FEAT-000043](records/FEAT-000043.json) | Runtime, session and concurrency limits | proposed | not\_planned |
+| [FEAT-000044](records/FEAT-000044.json) | Network, persistence and transfer capabilities | proposed | not\_planned |
+| [FEAT-000045](records/FEAT-000045.json) | Historical offer archive | proposed | not\_planned |
+| [FEAT-000046](records/FEAT-000046.json) | Availability and reliability observations | proposed | not\_planned |
+| [FEAT-000047](records/FEAT-000047.json) | Reusable workload requirement profiles | proposed | not\_planned |
+| [FEAT-000048](records/FEAT-000048.json) | Multi-provider workload feasibility planner | proposed | not\_planned |
+| [FEAT-000049](records/FEAT-000049.json) | Reproducible workload execution recipes | proposed | not\_planned |
+| [FEAT-000050](records/FEAT-000050.json) | Accepted dataset release integrity | proposed | not\_planned |
+| [FEAT-000051](records/FEAT-000051.json) | Private account entitlement registry | proposed | not\_planned |
+| [FEAT-000052](records/FEAT-000052.json) | Usage reconciliation and correction history | proposed | not\_planned |
+| [FEAT-000053](records/FEAT-000053.json) | Provider onboarding guides | proposed | not\_planned |
+| [FEAT-000054](records/FEAT-000054.json) | Resource reservation ledger | proposed | not\_planned |
+| [FEAT-000055](records/FEAT-000055.json) | Allowance exhaustion forecasting | proposed | not\_planned |
+| [FEAT-000056](records/FEAT-000056.json) | Workload continuity and recovery profiles | proposed | not\_planned |
+| [FEAT-000057](records/FEAT-000057.json) | Resource quarantine and exclusion controls | proposed | not\_planned |
+| [FEAT-000058](records/FEAT-000058.json) | Private data backup, restoration and portability | proposed | not\_planned |
+| [FEAT-000059](records/FEAT-000059.json) | Provider-neutral agent query interface | proposed | not\_planned |
+| [FEAT-000060](records/FEAT-000060.json) | Project resource inventory and accounting | proposed | not\_planned |
+| [FEAT-000061](records/FEAT-000061.json) | Workload execution journal | proposed | not\_planned |
+| [FEAT-000062](records/FEAT-000062.json) | Source rights and attribution registry | proposed | not\_planned |
+| [FEAT-000063](records/FEAT-000063.json) | Accessible and low-bandwidth interface | proposed | not\_planned |
+| [FEAT-000064](records/FEAT-000064.json) | Zero-cost execution authorization safeguards | proposed | not\_planned |

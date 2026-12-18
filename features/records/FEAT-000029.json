@@ -11,7 +11,8 @@
     "IDEA-000003"
   ],
   "acceptance_criteria": [
-    "Display claim-level source links, retrieval dates, contradictions and freshness."
+    "Display claim-level source links, retrieval dates, contradictions and freshness.",
+    "Expose dated evidence, terms, expiry and contradictory claims without exposing private account information."
   ],
   "testing": {
     "status": "untested"

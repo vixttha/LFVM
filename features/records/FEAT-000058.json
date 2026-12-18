@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000058",
+  "title": "Private data backup, restoration and portability",
+  "summary": "Export and restore private user data under explicit scope without leaking secrets to public records.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000016",
+    "IDEA-000025"
+  ],
+  "acceptance_criteria": [
+    "A round trip preserves approved IDs and correction history, rejects incompatible input, and excludes credentials."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Design constraints only; not evidence that this feature is implemented.",
+      "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "source_path": "LIBRARY-LAWS.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Search returns stable IDs and accurate offer counts",
-    "evidence and unknowns remain visible."
+    "evidence and unknowns remain visible.",
+    "Show current accepted offers separately from archived offers; search preserves source links and exact resource IDs."
   ],
   "testing": {
     "status": "untested"

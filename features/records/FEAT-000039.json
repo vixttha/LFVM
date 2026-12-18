@@ -11,7 +11,8 @@
     "IDEA-000004"
   ],
   "acceptance_criteria": [
-    "Reject duplicates, unsafe inputs and unreviewed canonical updates."
+    "Reject duplicates, unsafe inputs and unreviewed canonical updates.",
+    "Defer intake until moderation, duplicate handling and source-rights review exist; unreviewed submissions never write canonical data."
   ],
   "testing": {
     "status": "untested"

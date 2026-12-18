@@ -24,9 +24,12 @@
     "created_by": "human",
     "source": "LFVM permanent branch instructions and owner-approved project direction"
   },
-  "related_ideas": [],
+  "related_ideas": [
+    "IDEA-000027"
+  ],
   "risks": [
-    "Schema changes require coordinated review"
+    "Schema changes require coordinated review",
+    "Separate approval to create a blank workbook from acceptance of the exact artifact; no data import before both gates."
   ],
   "schema_version": 1,
   "summary": "Maintain independent template and populated spreadsheet editions; do not import or publish before foundation acceptance.",

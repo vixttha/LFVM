@@ -22,11 +22,14 @@
     "Reduces manual tracking work"
   ],
   "risks": [
-    "Credentials, permissions and API terms require review"
+    "Credentials, permissions and API terms require review",
+    "Supported integrations remain optional, consented, scoped read-only, revocable, and backed by manual fallback."
   ],
   "related_ideas": [
     "IDEA-000007",
-    "IDEA-000016"
+    "IDEA-000016",
+    "IDEA-000022",
+    "IDEA-000025"
   ],
   "evidence": []
 }

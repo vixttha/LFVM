@@ -11,7 +11,8 @@
     "IDEA-000013"
   ],
   "acceptance_criteria": [
-    "Match a workload to one resource profile with a source or reproducible test."
+    "Match a workload to one resource profile with a source or reproducible test.",
+    "Distinguish hypothetical, documented and observed compatibility, including runtime, session and concurrency restrictions."
   ],
   "testing": {
     "status": "untested"

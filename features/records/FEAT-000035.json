@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Do not sum incompatible units",
-    "clearly separate reported and estimated consumption."
+    "clearly separate reported and estimated consumption.",
+    "Show usage timelines and sourced versus estimated balances without summing incompatible units or duplicate shared pools."
   ],
   "testing": {
     "status": "untested"

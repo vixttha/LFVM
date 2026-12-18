@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000019",
+  "title": "Systematic free resource discovery",
+  "summary": "Identify permitted discovery channels and prioritize research gaps without promoting unverified offers.",
+  "kind": "research",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-authorized LFVM Phase 0 consolidated catalog, December 18 2026 (planning only)."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "high",
+  "complexity": "high",
+  "categories": [
+    "discovery"
+  ],
+  "benefits": [
+    "Identify permitted discovery channels and prioritize research gaps without promoting unverified offers."
+  ],
+  "risks": [
+    "Listings can be stale, duplicated, or outside source permissions."
+  ],
+  "related_ideas": [
+    "IDEA-000002",
+    "IDEA-000004",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing LFVM library policy is design context, not delivery evidence.",
+      "repository": "vixttha/LFVM",
+      "commit": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "path": "LIBRARY-LAWS.md"
+    }
+  ]
+}

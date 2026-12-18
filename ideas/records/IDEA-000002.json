@@ -22,12 +22,16 @@
     "Makes heterogeneous free resources discoverable"
   ],
   "risks": [
-    "Advertised free offers may be restricted or expired"
+    "Advertised free offers may be restricted or expired",
+    "Keep provider, platform, service, and offer distinct, including notebooks, CI, APIs, storage, and non-VM resources."
   ],
   "related_ideas": [
     "IDEA-000001",
     "IDEA-000004",
-    "IDEA-000005"
+    "IDEA-000005",
+    "IDEA-000019",
+    "IDEA-000020",
+    "IDEA-000022"
   ],
   "evidence": [
     {

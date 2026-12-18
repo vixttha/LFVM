@@ -11,7 +11,8 @@
     "IDEA-000004"
   ],
   "acceptance_criteria": [
-    "Require applicable E6 evidence, known mandatory fees and no automatic paid conversion."
+    "Require applicable E6 evidence, known mandatory fees and no automatic paid conversion.",
+    "A verified-free badge requires scenario-specific evidence, eligibility and current limits; unknown costs or auto-conversion block it."
   ],
   "testing": {
     "status": "untested"

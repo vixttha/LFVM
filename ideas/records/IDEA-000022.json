@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000022",
+  "title": "Account entitlement and eligibility intelligence",
+  "summary": "Separate public eligibility terms from private account entitlements and onboarding evidence.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-authorized LFVM Phase 0 consolidated catalog, December 18 2026 (planning only)."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "entitlement"
+  ],
+  "benefits": [
+    "Separate public eligibility terms from private account entitlements and onboarding evidence."
+  ],
+  "risks": [
+    "Account-specific benefits and identity requirements can change."
+  ],
+  "related_ideas": [
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000016"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing LFVM library policy is design context, not delivery evidence.",
+      "repository": "vixttha/LFVM",
+      "commit": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "path": "LIBRARY-LAWS.md"
+    }
+  ]
+}

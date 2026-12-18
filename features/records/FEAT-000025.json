@@ -11,7 +11,8 @@
     "IDEA-000015"
   ],
   "acceptance_criteria": [
-    "Clients can retrieve an accepted data revision with schema version and source provenance."
+    "Clients can retrieve an accepted data revision with schema version and source provenance.",
+    "Serve accepted public data read-only with schema and dataset revision; unknown or stale results remain explicit."
   ],
   "testing": {
     "status": "untested"

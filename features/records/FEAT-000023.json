@@ -10,7 +10,8 @@
     "IDEA-000013"
   ],
   "acceptance_criteria": [
-    "Each published benchmark identifies workload, profile, units, source and limitations."
+    "Each published benchmark identifies workload, profile, units, source and limitations.",
+    "Record exact software revision, hardware profile, inputs, units, run method, and the limits of reproducibility."
   ],
   "testing": {
     "status": "untested"

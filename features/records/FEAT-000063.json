@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000063",
+  "title": "Accessible and low-bandwidth interface",
+  "summary": "Make the accepted resource interface navigable by keyboard and assistive tech, including on phones and slow networks.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028",
+    "IDEA-000003",
+    "IDEA-000002"
+  ],
+  "acceptance_criteria": [
+    "Critical filters, values, and restrictions remain available at narrow widths and without heavy optional assets."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Design constraints only; not evidence that this feature is implemented.",
+      "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "source_path": "LIBRARY-LAWS.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

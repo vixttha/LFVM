@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Export records reconcile with canonical data and contain release/source pins",
-    "exclude private fields."
+    "exclude private fields.",
+    "Export accepted data only; version offline snapshots and resource passports with exact source pins and no private fields."
   ],
   "testing": {
     "status": "untested"

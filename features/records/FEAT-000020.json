@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Test calendar, rolling and unknown reset cases",
-    "never guess provider rules."
+    "never guess provider rules.",
+    "Document reset anchor, time zone, rollover and expiry; show unknown values rather than inventing a reset date."
   ],
   "testing": {
     "status": "untested"

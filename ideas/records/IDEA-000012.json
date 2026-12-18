@@ -22,11 +22,13 @@
     "Expands research coverage"
   ],
   "risks": [
-    "Spam, duplicates and malicious submissions require moderation"
+    "Spam, duplicates and malicious submissions require moderation",
+    "Defer public submissions pending moderation and source-rights review; submissions are not canonical data."
   ],
   "related_ideas": [
     "IDEA-000002",
-    "IDEA-000004"
+    "IDEA-000004",
+    "IDEA-000027"
   ],
   "evidence": []
 }

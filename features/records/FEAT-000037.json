@@ -11,7 +11,8 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "No account identifiers, credentials or private events appear in public Git or exports."
+    "No account identifiers, credentials or private events appear in public Git or exports.",
+    "Isolate private identifiers, credentials and logs; public exports must not retain sensitive values or recovery metadata."
   ],
   "testing": {
     "status": "untested"

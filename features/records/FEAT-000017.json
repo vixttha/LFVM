@@ -11,7 +11,8 @@
   ],
   "acceptance_criteria": [
     "Compare only compatible configurations",
-    "unknown resources remain unknown."
+    "unknown resources remain unknown.",
+    "Report per-device VRAM, accelerator placement and limits; do not imply separate devices have a single pooled memory allocation."
   ],
   "testing": {
     "status": "untested"

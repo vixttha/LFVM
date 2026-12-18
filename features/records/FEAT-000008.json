@@ -10,7 +10,8 @@
     "IDEA-000015"
   ],
   "acceptance_criteria": [
-    "Verify manifest paths, counts, digests and foreign keys across partitions."
+    "Verify manifest paths, counts, digests and foreign keys across partitions.",
+    "Record rollover thresholds and test manifest recovery; partitioning must not claim unlimited capacity in one workbook."
   ],
   "testing": {
     "status": "untested"

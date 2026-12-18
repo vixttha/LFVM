@@ -11,7 +11,8 @@
   ],
   "acceptance_criteria": [
     "Legacy labels are preserved",
-    "restricted or unverified offers are not misrepresented."
+    "restricted or unverified offers are not misrepresented.",
+    "Separate permanent, recurring, conditional, promotional, expiring, and trial terms while preserving F0–F5; unknown is not free."
   ],
   "testing": {
     "status": "untested"

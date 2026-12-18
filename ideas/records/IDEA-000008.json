@@ -22,11 +22,15 @@
     "Makes resource selection actionable"
   ],
   "risks": [
-    "Theoretical compatibility can be mistaken for tested support"
+    "Theoretical compatibility can be mistaken for tested support",
+    "Require a single coherent hardware and account profile; distinguish observed, documented, and theoretical fit."
   ],
   "related_ideas": [
     "IDEA-000002",
-    "IDEA-000013"
+    "IDEA-000013",
+    "IDEA-000020",
+    "IDEA-000021",
+    "IDEA-000023"
   ],
   "evidence": [
     {

@@ -12,7 +12,8 @@
     "IDEA-000017"
   ],
   "acceptance_criteria": [
-    "Handle shared pools, reset rules, unknown balances and overuse without false precision."
+    "Handle shared pools, reset rules, unknown balances and overuse without false precision.",
+    "Reconcile account and project totals for one quota pool at a time; never present unknown or estimated allowance as exact."
   ],
   "testing": {
     "status": "untested"

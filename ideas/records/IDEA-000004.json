@@ -22,11 +22,15 @@
     "Supports reproducible research and transparent decisions"
   ],
   "risks": [
-    "Public documentation cannot establish personal billing outcomes"
+    "Public documentation cannot establish personal billing outcomes",
+    "Verify each material field, distinguishing provider terms from measured results and retaining conflicts."
   ],
   "related_ideas": [
     "IDEA-000002",
-    "IDEA-000005"
+    "IDEA-000005",
+    "IDEA-000019",
+    "IDEA-000020",
+    "IDEA-000027"
   ],
   "evidence": [
     {

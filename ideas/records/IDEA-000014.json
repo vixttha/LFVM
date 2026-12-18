@@ -22,11 +22,13 @@
     "Supports fallback planning"
   ],
   "risks": [
-    "Alternatives may have different fees or legal restrictions"
+    "Alternatives may have different fees or legal restrictions",
+    "Recheck eligibility, fees, transfer needs, and quotas for alternatives rather than treating them as equivalent."
   ],
   "related_ideas": [
     "IDEA-000008",
-    "IDEA-000009"
+    "IDEA-000009",
+    "IDEA-000023"
   ],
   "evidence": []
 }

@@ -10,7 +10,8 @@
     "IDEA-000005"
   ],
   "acceptance_criteria": [
-    "Unknown or positive mandatory fees block verified zero-cost status."
+    "Unknown or positive mandatory fees block verified zero-cost status.",
+    "Record mandatory fees, card requirements, refundable deposits, possible overages and automatic conversion as separate facts."
   ],
   "testing": {
     "status": "untested"

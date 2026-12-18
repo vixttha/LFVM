@@ -22,12 +22,15 @@
     "Reduces manual comparison effort"
   ],
   "risks": [
-    "Opaque rankings may hide uncertainty or eligibility constraints"
+    "Opaque rankings may hide uncertainty or eligibility constraints",
+    "Explain why a result ranks, and never infer verified free from compatibility alone."
   ],
   "related_ideas": [
     "IDEA-000008",
     "IDEA-000014",
-    "IDEA-000017"
+    "IDEA-000017",
+    "IDEA-000021",
+    "IDEA-000026"
   ],
   "evidence": []
 }

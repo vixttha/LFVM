@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000044",
+  "title": "Network, persistence and transfer capabilities",
+  "summary": "Record ingress, egress, storage persistence, and transfer constraints per resource profile.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023",
+    "IDEA-000008",
+    "IDEA-000002"
+  ],
+  "acceptance_criteria": [
+    "Distinguish temporary from persistent storage; expose known transfer or egress limits and costs."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "other",
+      "claim": "Design constraints only; not evidence that this feature is implemented.",
+      "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "source_path": "LIBRARY-LAWS.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -11,7 +11,8 @@
   ],
   "acceptance_criteria": [
     "Each offer references a valid service and hierarchy",
-    "provider and offer counts are distinct."
+    "provider and offer counts are distinct.",
+    "An offer has a distinct provider/service chain and published eligibility; account entitlement is private and never guessed from public eligibility."
   ],
   "testing": {
     "status": "untested"

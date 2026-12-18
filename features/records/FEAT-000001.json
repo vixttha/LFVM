@@ -1,12 +1,20 @@
 {
   "acceptance_criteria": [
     "Accepted template version, exact commit and workbook digest exist before population.",
-    "All eight research tables are empty and the approved workbook acceptance suite passes."
+    "All eight research tables are empty and the approved workbook acceptance suite passes.",
+    "Separate authorization to build from acceptance; contract v1 is pre-build only. Require a current approved release-gate contract and exact owner-accepted artifact before population."
   ],
   "evidence": [
     {
       "kind": "other",
       "claim": "Existing LFVM design or gate context only; not proof of delivered feature or accepted workbook.",
+      "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
+      "source_path": "FOUNDATION-GATE.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/FOUNDATION-GATE.md"
+    },
+    {
+      "kind": "other",
+      "claim": "Existing foundation controls constrain planning and do not prove implementation or acceptance.",
       "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
       "source_path": "FOUNDATION-GATE.md",
       "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/FOUNDATION-GATE.md"

@@ -22,11 +22,14 @@
     "Prevents leakage and supports independent public reuse"
   ],
   "risks": [
-    "Secrets and personal activity could leak through logs or exports"
+    "Secrets and personal activity could leak through logs or exports",
+    "Keep backups, credentials, and usage logs out of public exports; authorize any private portability workflow."
   ],
   "related_ideas": [
     "IDEA-000003",
-    "IDEA-000007"
+    "IDEA-000007",
+    "IDEA-000022",
+    "IDEA-000025"
   ],
   "evidence": [
     {

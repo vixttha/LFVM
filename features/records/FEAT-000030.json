@@ -11,7 +11,8 @@
     "IDEA-000003"
   ],
   "acceptance_criteria": [
-    "Counts distinguish organizations, services and offers and display data revision."
+    "Counts distinguish organizations, services and offers and display data revision.",
+    "Report missing or stale coverage by provider type, region and evidence field separately from accepted offer counts."
   ],
   "testing": {
     "status": "untested"

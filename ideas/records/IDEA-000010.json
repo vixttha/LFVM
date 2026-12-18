@@ -22,11 +22,14 @@
     "Improves freshness of offer data"
   ],
   "risks": [
-    "Rate limits, false positives and changing terms require review"
+    "Rate limits, false positives and changing terms require review",
+    "Monitoring queues a dated review; it does not publish changes automatically or promise continuous coverage."
   ],
   "related_ideas": [
     "IDEA-000004",
-    "IDEA-000011"
+    "IDEA-000011",
+    "IDEA-000019",
+    "IDEA-000020"
   ],
   "evidence": [
     {

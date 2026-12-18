@@ -10,7 +10,8 @@
     "IDEA-000004"
   ],
   "acceptance_criteria": [
-    "Use A/B/C/U and dated rationale without equating legitimacy with security."
+    "Use A/B/C/U and dated rationale without equating legitimacy with security.",
+    "Keep legitimacy grade distinct from security, availability, and billing status, with dated rationale."
   ],
   "testing": {
     "status": "untested"

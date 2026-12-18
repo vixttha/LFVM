@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000026",
+  "title": "Proactive zero-cost execution protection",
+  "summary": "Make a documented zero-cost decision before proposing any future execution.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-authorized LFVM Phase 0 consolidated catalog, December 18 2026 (planning only)."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "zero-cost"
+  ],
+  "benefits": [
+    "Make a documented zero-cost decision before proposing any future execution."
+  ],
+  "risks": [
+    "A free claim can become unsafe after entitlement, quota, or terms change."
+  ],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000005",
+    "IDEA-000017"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing LFVM library policy is design context, not delivery evidence.",
+      "repository": "vixttha/LFVM",
+      "commit": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "path": "LIBRARY-LAWS.md"
+    }
+  ]
+}

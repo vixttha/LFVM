@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Usage has explicit units, period and source",
-    "no private records appear in public exports."
+    "no private records appear in public exports.",
+    "Maintain source, units and consumption period in every private event; imported and corrected events are traceable and export-safe."
   ],
   "testing": {
     "status": "untested"

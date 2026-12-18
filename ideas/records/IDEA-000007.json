@@ -22,12 +22,14 @@
     "Helps users budget free resources"
   ],
   "risks": [
-    "Personal consumption is not inferable from public prices"
+    "Personal consumption is not inferable from public prices",
+    "Keep ledger events private, link corrections, and count each shared-pool consumption event once."
   ],
   "related_ideas": [
     "IDEA-000006",
     "IDEA-000016",
-    "IDEA-000018"
+    "IDEA-000018",
+    "IDEA-000025"
   ],
   "evidence": []
 }

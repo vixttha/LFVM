@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "No implicit cross-unit conversions",
-    "distinguish input/output tokens and unknown exchange rules."
+    "distinguish input/output tokens and unknown exchange rules.",
+    "Separate input/output tokens, requests, compute units and resource-hours; conversions require documented conditions."
   ],
   "testing": {
     "status": "untested"

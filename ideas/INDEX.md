@@ -22,3 +22,13 @@
 | [IDEA-000016](records/IDEA-000016.json) | Privacy-preserving personal resource management | captured | not\_planned |
 | [IDEA-000017](records/IDEA-000017.json) | Free computing workload planner | captured | not\_planned |
 | [IDEA-000018](records/IDEA-000018.json) | Optional authorized provider usage integrations | captured | not\_planned |
+| [IDEA-000019](records/IDEA-000019.json) | Systematic free resource discovery | captured | not\_planned |
+| [IDEA-000020](records/IDEA-000020.json) | Resource availability and reliability intelligence | captured | not\_planned |
+| [IDEA-000021](records/IDEA-000021.json) | Reusable, evidence-backed workload recipes | captured | not\_planned |
+| [IDEA-000022](records/IDEA-000022.json) | Account entitlement and eligibility intelligence | captured | not\_planned |
+| [IDEA-000023](records/IDEA-000023.json) | Workload continuity and portability | captured | not\_planned |
+| [IDEA-000024](records/IDEA-000024.json) | Provider-neutral agent access | captured | not\_planned |
+| [IDEA-000025](records/IDEA-000025.json) | Cross-project resource management | captured | not\_planned |
+| [IDEA-000026](records/IDEA-000026.json) | Proactive zero-cost execution protection | captured | not\_planned |
+| [IDEA-000027](records/IDEA-000027.json) | Data rights and attribution | captured | not\_planned |
+| [IDEA-000028](records/IDEA-000028.json) | Accessible free computing platform | captured | not\_planned |

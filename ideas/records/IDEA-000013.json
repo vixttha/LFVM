@@ -22,10 +22,13 @@
     "Supports realistic performance comparisons"
   ],
   "risks": [
-    "Workload restrictions and variable shared hardware limit comparability"
+    "Workload restrictions and variable shared hardware limit comparability",
+    "Record pinned inputs, runner profile, units, method, and limitations rather than transferring benchmark results across profiles."
   ],
   "related_ideas": [
-    "IDEA-000008"
+    "IDEA-000008",
+    "IDEA-000020",
+    "IDEA-000021"
   ],
   "evidence": [
     {

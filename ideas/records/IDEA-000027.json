@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000027",
+  "title": "Data rights and attribution",
+  "summary": "Record which sources permit collection and redistribution and what attribution is required.",
+  "kind": "process",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-authorized LFVM Phase 0 consolidated catalog, December 18 2026 (planning only)."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "data-rights"
+  ],
+  "benefits": [
+    "Record which sources permit collection and redistribution and what attribution is required."
+  ],
+  "risks": [
+    "Public availability does not imply permission to republish."
+  ],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000012",
+    "IDEA-000015"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing LFVM library policy is design context, not delivery evidence.",
+      "repository": "vixttha/LFVM",
+      "commit": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
+      "path": "LIBRARY-LAWS.md"
+    }
+  ]
+}

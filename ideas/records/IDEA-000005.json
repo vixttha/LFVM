@@ -22,11 +22,14 @@
     "Reduces accidental charges"
   ],
   "risks": [
-    "Unknown fees or account eligibility can invalidate a claim"
+    "Unknown fees or account eligibility can invalidate a claim",
+    "Unknown fees, paid conversion, deposits, card requirements, and eligibility must be surfaced before claiming zero cost."
   ],
   "related_ideas": [
     "IDEA-000004",
-    "IDEA-000006"
+    "IDEA-000006",
+    "IDEA-000022",
+    "IDEA-000026"
   ],
   "evidence": [
     {

@@ -11,7 +11,8 @@
     "IDEA-000011"
   ],
   "acceptance_criteria": [
-    "Record source revision and change, respect access terms, and do not auto-publish unverified claims."
+    "Record source revision and change, respect access terms, and do not auto-publish unverified claims.",
+    "Track business-term changes, outages, discontinuation and failed observations distinctly; queue review and retain earlier terms."
   ],
   "testing": {
     "status": "untested"
@@ -23,6 +24,13 @@
       "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
       "source_path": "LIBRARY-LAWS.md",
       "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/LIBRARY-LAWS.md"
+    },
+    {
+      "kind": "other",
+      "claim": "Existing foundation controls constrain planning and do not prove implementation or acceptance.",
+      "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
+      "source_path": "FOUNDATION-GATE.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/FOUNDATION-GATE.md"
     }
   ],
   "release_membership": "NOT_ASSERTED"

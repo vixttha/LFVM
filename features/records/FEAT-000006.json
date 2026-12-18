@@ -11,7 +11,8 @@
   ],
   "acceptance_criteria": [
     "Preserve source IDs and field values",
-    "demonstrate staged reconciliation and rollback."
+    "demonstrate staged reconciliation and rollback.",
+    "Run a lossless migration comparison with stable IDs, field-level dispositions and rollback to the previous accepted edition."
   ],
   "testing": {
     "status": "untested"

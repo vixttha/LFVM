@@ -11,7 +11,8 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Daily and monthly values remain distinct and can be verified against documented terms."
+    "Daily and monthly values remain distinct and can be verified against documented terms.",
+    "Explicitly represent calendar and rolling daily, weekly, monthly, annual, promotional, lifetime and unknown allowance windows."
   ],
   "testing": {
     "status": "untested"

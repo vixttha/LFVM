@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Known material fields have matching current evidence",
-    "contradictory claims remain visible."
+    "contradictory claims remain visible.",
+    "Distinguish sourced terms from measured observations; each material assertion carries date, scope, confidence, and contrary evidence if present."
   ],
   "testing": {
     "status": "untested"

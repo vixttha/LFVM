@@ -13,7 +13,8 @@
     "IDEA-000017"
   ],
   "acceptance_criteria": [
-    "Honor workload constraints, eligibility, known fees and evidence limitations."
+    "Honor workload constraints, eligibility, known fees and evidence limitations.",
+    "Separate workload fit from verified-free status. Only offers that pass FEAT-000011 qualify as verified free; explain conditional eligibility and unknowns."
   ],
   "testing": {
     "status": "untested"

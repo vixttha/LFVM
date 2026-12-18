@@ -11,7 +11,8 @@
     "IDEA-000015"
   ],
   "acceptance_criteria": [
-    "Reject duplicate IDs, dangling references and cross-profile joins."
+    "Reject duplicate IDs, dangling references and cross-profile joins.",
+    "Use explicit IDs for provider, service, offer, profile, and quota pool; reject duplicates and references outside the chosen profile."
   ],
   "testing": {
     "status": "untested"

@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Display independent assessments, sources and unknowns",
-    "no composite safety guarantee."
+    "no composite safety guarantee.",
+    "Distinguish public evidence from account-specific privacy and workload policy; unknown is not a safety guarantee."
   ],
   "testing": {
     "status": "untested"

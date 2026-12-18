@@ -1,7 +1,8 @@
 {
   "acceptance_criteria": [
     "No filled workbook is locked before accepted blank template and evidence validation.",
-    "Reconcile all 54 source records with documented dispositions before initial data acceptance."
+    "Reconcile all 54 source records with documented dispositions before initial data acceptance.",
+    "Import only after accepted template and authorized intake; reconcile 54 historical source items including duplicate, excluded, and superseded dispositions without asserting 54 providers."
   ],
   "evidence": [
     {
@@ -10,6 +11,13 @@
       "source_sha": "fa8c4fd2a8ad2da36ee60797b0d314494b7180e2",
       "source_path": "SOURCE-MIGRATION-REPAIR.md",
       "receipt": "https://github.com/vixttha/LFVM/blob/fa8c4fd2a8ad2da36ee60797b0d314494b7180e2/SOURCE-MIGRATION-REPAIR.md"
+    },
+    {
+      "kind": "other",
+      "claim": "Existing foundation controls constrain planning and do not prove implementation or acceptance.",
+      "source_sha": "56c1f378fd0d891426365875fcea242ba5592c2f",
+      "source_path": "FOUNDATION-GATE.md",
+      "receipt": "https://github.com/vixttha/LFVM/blob/56c1f378fd0d891426365875fcea242ba5592c2f/FOUNDATION-GATE.md"
     }
   ],
   "id": "FEAT-000002",

@@ -12,7 +12,8 @@
   ],
   "acceptance_criteria": [
     "Distinguish recurring, rolling and unknown dates",
-    "avoid inventing reset timestamps."
+    "avoid inventing reset timestamps.",
+    "Distinguish known reset, expiration and rolling horizons in the provider's stated time zone; do not fabricate a calendar event."
   ],
   "testing": {
     "status": "untested"
