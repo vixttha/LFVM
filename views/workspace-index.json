@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "6180aacdacd0cdf77e9140885632538b580455dc5560f4a75a2f564347ca66f2",
+  "canonical_digest": "ce6995c103335180920f01f1da9b563b3c9829338ecdbce4bf49891dd07944b3",
   "counts": {
     "not_participating": 5,
     "participating": 1,
@@ -8,7 +8,7 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:14.729979+00:00",
+  "generated_at": "2026-12-18T14:46:17.015552+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
@@ -600,7 +600,7 @@
   ],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "f36c54d55ccb2b644f637d157e2baca07e8d19ba",
+  "source_head": "e8c7e3aaa2d653f4bb7826a73eacb11a0207b71d",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -728,24 +728,58 @@
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
-      "decision": null,
-      "decision_path": null,
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+        "basis": "excluded",
+        "branch_id": "br_a5494b84f37c487d80916563211efb9f",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "host_evidence",
+            "recorded_at": "2026-12-18T14:46:14.729979+00:00",
+            "reference": "https://github.com/vixttha/LFVM/blob/f36c54d55ccb2b644f637d157e2baca07e8d19ba/branches/records/br_a5494b84f37c487d80916563211efb9f.json",
+            "revision": "f36c54d55ccb2b644f637d157e2baca07e8d19ba",
+            "source": "GitHub LFVM exact revision"
+          },
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-18T14:46:14.729979+00:00",
+            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for readme-hq",
+            "revision": "f36c54d55ccb2b644f637d157e2baca07e8d19ba",
+            "source": "vixttha"
+          }
+        ],
+        "expected_head": "f36c54d55ccb2b644f637d157e2baca07e8d19ba",
+        "expected_tip": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+        "id": "mem_6175f976305840d3b234b3f4923e9e91",
+        "previous_membership_id": null,
+        "reason": "Permanent documentation support kit and scoped link repair passed; no main publication or current separate README task authorized.",
+        "recorded_at": "2026-12-18T14:46:14.729979+00:00",
+        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+      },
+      "decision_path": "workspace/memberships/mem_6175f976305840d3b234b3f4923e9e91.json",
       "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
       "integration": "Unintegrated",
-      "membership_history": [],
+      "membership_history": [
+        "workspace/memberships/mem_6175f976305840d3b234b3f4923e9e91.json"
+      ],
       "name": "readme-hq",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
       "purpose": "Documentation",
       "record_path": "branches/records/br_a5494b84f37c487d80916563211efb9f.json",
-      "recorded_membership": "Unresolved",
+      "recorded_membership": "Not Participating",
       "reports": [],
       "scopes": [],
       "tip": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
       "uncertainty": [
-        "membership_not_evidenced",
         "metadata_operation_reconciliation_required"
       ]
     },
