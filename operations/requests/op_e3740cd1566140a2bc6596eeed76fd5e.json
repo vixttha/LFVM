@@ -1,0 +1,49 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; library-of-free-virtual-machines-spreadsheet-library lifecycle_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_140e2b366c0a43138f8ba47b260b442e",
+  "expected_head": "27dc57b72838625ca55304b81d883e3b544c0aa4",
+  "expected_refs": {
+    "A.R.C.H": "27dc57b72838625ca55304b81d883e3b544c0aa4",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "93a79040916131d66c214d0d38266e90a6fca119",
+  "expected_tree": "1f0fab98a79be6ae83d424280843ecb7931e5c5b",
+  "id": "op_e3740cd1566140a2bc6596eeed76fd5e",
+  "kind": "metadata",
+  "name": "library-of-free-virtual-machines-spreadsheet-library",
+  "operation": "lifecycle_decision",
+  "payload_digest": "e2c05012db2dc16408b5f7f5177431eb35b37dad6476c894d32e2ba1b938c161",
+  "planned_changes": [
+    {
+      "after": "aa8646d488aa2ee6a5cf990ad16fa536316eca38",
+      "before": "7eb04af5e904b9342b42547e8f5a3b068541dc51",
+      "path": "branches/records/br_140e2b366c0a43138f8ba47b260b442e.json"
+    },
+    {
+      "after": "ae438585fe248b751df0b3045f6316676246f6f7",
+      "before": null,
+      "path": "history/events/evt_60331615f00641b28a166d76d15b8d4e.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Permanent research library consumer; pre-build checks pass, data v0.0.0.1 depends on accepted blank template. 54 researched offers are not imported records and no workbook exists.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:45:45.484532+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}
