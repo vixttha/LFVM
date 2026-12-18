@@ -1,0 +1,39 @@
+{
+  "coverage": "complete",
+  "expected_head": "2690506a5151d8317abcd00c4cccf7d74cc773da",
+  "id": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-18T22:46:40.424Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "Independent GitHub branch ref readback, matched against isolated Git inventory. Provenistem verification: https://github.com/vixttha/LFVM/actions/runs/50404264226; authority: LFVM owner Phase 0 approval; authenticated GitHub repository administrator and exact visible refs independently read back; actor: vixttha; request digest: 4feff0dfaa88cbced2859a963888260516c10c2d3b0bbad927286a7973699b3b",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-18T22:46:40.424Z"
+  },
+  "recorded_at": "2026-12-18T22:46:40.424Z",
+  "refs": {
+    "A.R.C.H": "2690506a5151d8317abcd00c4cccf7d74cc773da",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "729c262b7b185b19653f93142333b2df4f1b4639",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "8ebf533570e9645feeead8f2c51e2c6adc7a3e04",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "source": "git:bare"
+}

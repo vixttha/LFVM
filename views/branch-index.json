@@ -49,28 +49,41 @@
           "path": "history/events/evt_7539cf52785c4460affcbff209aa3e04.json",
           "recorded_at": "2026-12-18T14:45:22.825894+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "2690506a5151d8317abcd00c4cccf7d74cc773da"
+          },
+          "before": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "bace5e3651dff9ee460b85cbdfa28b378484cfac"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_e62246d62162493b8f0330e6891236e9",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+          "occurred_at": null,
+          "path": "history/events/evt_e62246d62162493b8f0330e6891236e9.json",
+          "recorded_at": "2026-12-18T22:46:40.424Z",
+          "source": "git:bare"
         }
       ],
       "id": "br_06ede372e97f4d72945f5de4b52d0fc4",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-      "last_observed_tip_change_at": "2026-12-18T14:45:22.825894+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
+      "last_observed_tip_change_at": "2026-12-18T22:46:40.424Z",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "A.R.C.H",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
-      "observed_activity": {
-        "age_seconds": 647,
-        "committed_at": "2026-12-18T14:35:50Z",
-        "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-        "source": "git:bare",
-        "status": "commit_timestamp_claim",
-        "tip": "bace5e3651dff9ee460b85cbdfa28b378484cfac"
-      },
+      "observed_activity": null,
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -82,12 +95,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "bace5e3651dff9ee460b85cbdfa28b378484cfac",
+        "commit": "2690506a5151d8317abcd00c4cccf7d74cc773da",
         "reachability": "unverified",
         "repository": "vixttha/LFVM"
       },
       "system_branch": true,
-      "tip": "bace5e3651dff9ee460b85cbdfa28b378484cfac"
+      "tip": "2690506a5151d8317abcd00c4cccf7d74cc773da"
     },
     {
       "activity": "Dormant",
@@ -237,17 +250,17 @@
       "id": "br_035242dbf56744f391a1bd0770d1aace",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:45:22.825894+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "arch-install/v0.0.1.8-lfvm",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 115,
+        "age_seconds": 28918,
         "committed_at": "2026-12-18T09:44:42-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -395,17 +408,17 @@
       "id": "br_7c13ebb7d3254f65a74e065bbbce2972",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "Brand-Identity",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1862678,
+        "age_seconds": 1891481,
         "committed_at": "2026-11-27T01:21:59Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -575,17 +588,17 @@
       "id": "br_140e2b366c0a43138f8ba47b260b442e",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "library-of-free-virtual-machines-spreadsheet-library",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1851906,
+        "age_seconds": 1880709,
         "committed_at": "2026-11-26T23:21:31-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -748,17 +761,17 @@
       "id": "br_2611ae1ac402465489183c67e9bf5c73",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "library-of-free-virtual-machines-spreadsheet-template",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1851911,
+        "age_seconds": 1880714,
         "committed_at": "2026-11-26T23:21:26-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -911,17 +924,17 @@
       "id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "Lydite-Test-Vault",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852893,
+        "age_seconds": 1881696,
         "committed_at": "2026-11-26T23:05:04-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -1057,28 +1070,41 @@
           "path": "history/events/evt_dd6a6dea032d4cf88cbe1736d8579ba5.json",
           "recorded_at": "2026-12-18T14:45:24.217109+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "main",
+            "presence": "present",
+            "tip": "8ebf533570e9645feeead8f2c51e2c6adc7a3e04"
+          },
+          "before": {
+            "name": "main",
+            "presence": "present",
+            "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_e9b8ff7f92044f90942f974a292b4b2e",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+          "occurred_at": null,
+          "path": "history/events/evt_e9b8ff7f92044f90942f974a292b4b2e.json",
+          "recorded_at": "2026-12-18T22:46:40.424Z",
+          "source": "git:bare"
         }
       ],
       "id": "br_47a77d16a2f64f9a804221f2139cf34c",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-      "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
+      "last_observed_tip_change_at": "2026-12-18T22:46:40.424Z",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "main",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
-      "observed_activity": {
-        "age_seconds": 1865248,
-        "committed_at": "2026-11-26T19:39:09-05:00",
-        "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-        "source": "git:bare",
-        "status": "commit_timestamp_claim",
-        "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
-      },
+      "observed_activity": null,
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -1090,12 +1116,12 @@
       "restrictions": "Owner Approval Required",
       "schema_version": 1,
       "source_reference": {
-        "commit": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+        "commit": "8ebf533570e9645feeead8f2c51e2c6adc7a3e04",
         "reachability": "unverified",
         "repository": "vixttha/LFVM"
       },
       "system_branch": false,
-      "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
+      "tip": "8ebf533570e9645feeead8f2c51e2c6adc7a3e04"
     },
     {
       "activity": "Blocked",
@@ -1223,28 +1249,41 @@
           "path": "history/events/evt_e42b3e899d9743e98ba1bf759851226c.json",
           "recorded_at": "2026-12-18T14:45:31.695301+00:00",
           "source": "git:bare"
+        },
+        {
+          "after": {
+            "name": "Provenistem",
+            "presence": "present",
+            "tip": "729c262b7b185b19653f93142333b2df4f1b4639"
+          },
+          "before": {
+            "name": "Provenistem",
+            "presence": "present",
+            "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_ada00e135746471fa803adb8abcdc737",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+          "occurred_at": null,
+          "path": "history/events/evt_ada00e135746471fa803adb8abcdc737.json",
+          "recorded_at": "2026-12-18T22:46:40.424Z",
+          "source": "git:bare"
         }
       ],
       "id": "br_53ab3e1266234d009727fdba8a778f2f",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-      "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
+      "last_observed_tip_change_at": "2026-12-18T22:46:40.424Z",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "Provenistem",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
-      "observed_activity": {
-        "age_seconds": 798287,
-        "committed_at": "2026-12-09T09:01:50Z",
-        "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-        "source": "git:bare",
-        "status": "commit_timestamp_claim",
-        "tip": "def245737c883520792dab3bc8fd15290c361c5a"
-      },
+      "observed_activity": null,
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -1256,12 +1295,12 @@
       "restrictions": "Owner Approval Required",
       "schema_version": 1,
       "source_reference": {
-        "commit": "def245737c883520792dab3bc8fd15290c361c5a",
+        "commit": "729c262b7b185b19653f93142333b2df4f1b4639",
         "reachability": "unverified",
         "repository": "vixttha/LFVM"
       },
       "system_branch": false,
-      "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+      "tip": "729c262b7b185b19653f93142333b2df4f1b4639"
     },
     {
       "activity": "Idle",
@@ -1391,17 +1430,17 @@
       "id": "br_a5494b84f37c487d80916563211efb9f",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "readme-hq",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852914,
+        "age_seconds": 1881717,
         "committed_at": "2026-11-26T23:04:43-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -1554,17 +1593,17 @@
       "id": "br_886af85cbad647248f51e10d0937479b",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "review/provenistem-032-legacy-adoption",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 798299,
+        "age_seconds": 827102,
         "committed_at": "2026-12-09T04:01:38-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -1710,17 +1749,17 @@
       "id": "br_35dc8f50c4af465eb89cb907ecc08f09",
       "identity_state": "observed",
       "integration": "Integrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "review/provenistem-032-legacy-qualified",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 798287,
+        "age_seconds": 827090,
         "committed_at": "2026-12-09T09:01:50Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -1873,17 +1912,17 @@
       "id": "br_6fac064886b04a2ea80356e03ab23d08",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "Veraphify",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1852919,
+        "age_seconds": 1881722,
         "committed_at": "2026-11-26T23:04:38-05:00",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -2036,17 +2075,17 @@
       "id": "br_bcdae6c0451748908f86c4a4df82d98b",
       "identity_state": "observed",
       "integration": "Unintegrated",
-      "last_observation": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+      "last_observation": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
       "last_observed_tip_change_at": "2026-12-18T14:35:49.894706+00:00",
-      "last_seen": "2026-12-18T14:45:22.825894+00:00",
+      "last_seen": "2026-12-18T22:46:40.424Z",
       "name": "Version-Issues-Hub",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "observation_recorded_at": "2026-12-18T14:45:22.825894+00:00",
+      "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
+      "observation_recorded_at": "2026-12-18T22:46:40.424Z",
       "observation_source": "git:bare",
       "observed_activity": {
-        "age_seconds": 1862733,
+        "age_seconds": 1891536,
         "committed_at": "2026-11-27T01:21:04Z",
         "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
         "source": "git:bare",
@@ -2072,7 +2111,7 @@
       "tip": "3a81d55c23850b089084d48a925b1765147379dd"
     }
   ],
-  "canonical_digest": "478e9495987a77e4f8116859ce3efdba43a7f9c402f19af7c28561d1841e5414",
+  "canonical_digest": "f6cd71c991d20ae3967bfa09f08df7c7f613bfb0783273af98140a9ee764118c",
   "counts": {
     "absent": 0,
     "present": 13,
@@ -2081,93 +2120,40 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:37.139872+00:00",
+  "generated_at": "2026-12-18T22:46:40.424Z",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 27,
-    "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
+    "history_count": 30,
+    "latest_event_path": "history/events/evt_e9b8ff7f92044f90942f974a292b4b2e.json",
     "latest_receipt_path": "operations/receipts/op_33d0616d5fb142058801905abfbdd661.json",
     "latest_request_path": "operations/requests/op_6c64bad2294a47fe875efadcfb1748f2.json",
     "pending": [],
     "receipt_count": 25,
     "request_count": 25
   },
-  "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
-  "last_successful_observation_at": "2026-12-18T14:45:22.825894+00:00",
-  "last_successful_observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "last_observed_at": "2026-12-18T22:46:40.424Z",
+  "last_successful_observation_at": "2026-12-18T22:46:40.424Z",
+  "last_successful_observation_id": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
   "limitations": [],
   "observation_configuration": {
     "host_schedule_activation": "unverified",
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
-  "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+  "observation_id": "obs_b8d1a4078e3d4640b6ae81edf85f8fa8",
+  "observation_path": "observations/runs/obs_b8d1a4078e3d4640b6ae81edf85f8fa8.json",
   "observation_provenance": {
-    "activity": {
-      "A.R.C.H": {
-        "committed_at": "2026-12-18T14:35:50Z",
-        "tip": "bace5e3651dff9ee460b85cbdfa28b378484cfac"
-      },
-      "Brand-Identity": {
-        "committed_at": "2026-11-27T01:21:59Z",
-        "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f"
-      },
-      "Lydite-Test-Vault": {
-        "committed_at": "2026-11-26T23:05:04-05:00",
-        "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f"
-      },
-      "Provenistem": {
-        "committed_at": "2026-12-09T09:01:50Z",
-        "tip": "def245737c883520792dab3bc8fd15290c361c5a"
-      },
-      "Veraphify": {
-        "committed_at": "2026-11-26T23:04:38-05:00",
-        "tip": "f92d9b623c51813bc627069eaad3e24273afadb1"
-      },
-      "Version-Issues-Hub": {
-        "committed_at": "2026-11-27T01:21:04Z",
-        "tip": "3a81d55c23850b089084d48a925b1765147379dd"
-      },
-      "arch-install/v0.0.1.8-lfvm": {
-        "committed_at": "2026-12-18T09:44:42-05:00",
-        "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
-      },
-      "library-of-free-virtual-machines-spreadsheet-library": {
-        "committed_at": "2026-11-26T23:21:31-05:00",
-        "tip": "93a79040916131d66c214d0d38266e90a6fca119"
-      },
-      "library-of-free-virtual-machines-spreadsheet-template": {
-        "committed_at": "2026-11-26T23:21:26-05:00",
-        "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9"
-      },
-      "main": {
-        "committed_at": "2026-11-26T19:39:09-05:00",
-        "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe"
-      },
-      "readme-hq": {
-        "committed_at": "2026-11-26T23:04:43-05:00",
-        "tip": "46ab6fad67857df1d44ec2c381ed69fedf6b8511"
-      },
-      "review/provenistem-032-legacy-adoption": {
-        "committed_at": "2026-12-09T04:01:38-05:00",
-        "tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b"
-      },
-      "review/provenistem-032-legacy-qualified": {
-        "committed_at": "2026-12-09T09:01:50Z",
-        "tip": "def245737c883520792dab3bc8fd15290c361c5a"
-      }
-    },
-    "completed_at": "2026-12-18T14:45:22.825825+00:00",
+    "activity": {},
+    "completed_at": "2026-12-18T22:46:40.424Z",
     "metadata": {
-      "activity": "complete",
+      "activity": "not_requested",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "isolated bare Git heads; authority: https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; fresh inventory; verified owner-triggered GitHub Actions run 50318609182/1; actor: vixttha; request digest: 5687acf2687fc0b7a0115cb5468ae348f6c52c3bdb591c1b97500515d4fb4f1b",
+    "reference": "Independent GitHub branch ref readback, matched against isolated Git inventory. Provenistem verification: https://github.com/vixttha/LFVM/actions/runs/50404264226; authority: LFVM owner Phase 0 approval; authenticated GitHub repository administrator and exact visible refs independently read back; actor: vixttha; request digest: 4feff0dfaa88cbced2859a963888260516c10c2d3b0bbad927286a7973699b3b",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-18T14:45:22.786188+00:00"
+    "started_at": "2026-12-18T22:46:40.424Z"
   },
   "observation_source": "git:bare",
   "operational_status": {
@@ -2178,7 +2164,7 @@
   },
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "d4854fdacd2907b256f3c851596d97dbb0fe0edb",
+  "source_head": "2690506a5151d8317abcd00c4cccf7d74cc773da",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
