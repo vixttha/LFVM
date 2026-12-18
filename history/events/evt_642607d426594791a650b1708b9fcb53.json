@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "review/provenistem-032-legacy-adoption",
+    "presence": "present",
+    "tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b"
+  },
+  "after_classification": {
+    "activity": "Dormant",
+    "completion": "Complete",
+    "disposition": "Legacy",
+    "historical_role": "Previous Implementation",
+    "integration": "Unintegrated",
+    "purpose": "Audit",
+    "restrictions": "Read-only"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "review/provenistem-032-legacy-adoption",
+    "presence": "present",
+    "tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_886af85cbad647248f51e10d0937479b",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:48.237591+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/1f3fa43e0f1423156d9512b59c4fde60e4b4843b/LFVM-CONTEXT.md",
+      "revision": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:48.237591+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/1f3fa43e0f1423156d9512b59c4fde60e4b4843b/.github/workflows/provenistem-032-legacy-adoption.yml",
+      "revision": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:48.237591+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/48266535345",
+      "revision": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "22839bb8ec51817a5140363f2881c67a1725782f",
+  "id": "evt_642607d426594791a650b1708b9fcb53",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Preserved review-only candidate of the .32 legacy conversion. Successful historical review run; diverges from the selected permanent revision by one commit on each side. Keep as evidence, not active development.",
+  "recorded_at": "2026-12-18T14:45:48.237591+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "13e2b7fec2914317bb49f43e1ee56cdd86044456",
+  "workspace_membership_id": null
+}
