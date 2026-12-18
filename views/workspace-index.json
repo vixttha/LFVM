@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "df045138f58f054eaf9437b4cf7e27caaccf449f0415614e40344e8940d435ff",
+  "canonical_digest": "fc951a7520d973ce37868e24b3b78847999e8ffa90e28f31dc82a5d911c304d6",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:53.977728+00:00",
+  "generated_at": "2026-12-18T14:45:56.008467+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 26,
-    "latest_event_path": "history/events/evt_2f644fbdb87a457b8b3b825becd1ba16.json",
+    "history_count": 27,
+    "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
     "latest_receipt_path": "operations/receipts/op_18ad739b92a74b35bd3b8bf014bdb95b.json",
     "latest_request_path": "operations/requests/op_222b59b235fb409293eea47956923f1f.json",
     "pending": [
@@ -113,7 +113,7 @@
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "548f7bb62d4f9bde196b138760203263b808e41b",
+  "source_head": "08764eafc3d3055307e2d211fbb3e29dcb6bd3c4",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -146,25 +146,25 @@
       ]
     },
     {
-      "activity": "Unknown",
+      "activity": "Dormant",
       "authority_status": "external_verification_required",
       "branch_context": null,
       "branch_id": "br_035242dbf56744f391a1bd0770d1aace",
-      "completion": "Unknown",
+      "completion": "Complete",
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Legacy",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
-      "integration": "Unknown",
+      "integration": "Unintegrated",
       "membership_history": [],
       "name": "arch-install/v0.0.1.8-lfvm",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_035242dbf56744f391a1bd0770d1aace.json",
       "recorded_membership": "Unresolved",
       "reports": [],

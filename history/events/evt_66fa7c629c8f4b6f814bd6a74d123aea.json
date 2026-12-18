@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "arch-install/v0.0.1.8-lfvm",
+    "presence": "present",
+    "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
+  },
+  "after_classification": {
+    "activity": "Dormant",
+    "completion": "Complete",
+    "disposition": "Legacy",
+    "historical_role": "Audit Evidence",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Read-only"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "arch-install/v0.0.1.8-lfvm",
+    "presence": "present",
+    "tip": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_035242dbf56744f391a1bd0770d1aace",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:53.977728+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/5e8ab28cadff2ac35d9409627f2609efa5a0f53b/.arch-reconcile/grant.json",
+      "revision": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:53.977728+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50316934242",
+      "revision": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:45:53.977728+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only",
+      "revision": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "548f7bb62d4f9bde196b138760203263b808e41b",
+  "id": "evt_66fa7c629c8f4b6f814bd6a74d123aea",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "One-time installation/metadata reconciliation evidence lane, not recurring project work. Installation succeeded on prior runner commit; preserved without deletion after this reconciliation.",
+  "recorded_at": "2026-12-18T14:45:53.977728+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "85365b5f10c4a64d5858655a9f92be3f63fb6853",
+  "workspace_membership_id": null
+}
