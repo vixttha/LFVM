@@ -1,28 +1,22 @@
 {
-  "canonical_digest": "11fd654fb27162b0d3455ac62953e0d86fc5db35753129fb99cd5427c7550428",
+  "canonical_digest": "eeef1e8a0199c19e00fc3de291a652110c75b560fa798ae0fa23e275ee6293a9",
   "counts": {
-    "not_participating": 4,
+    "not_participating": 5,
     "participating": 1,
-    "unresolved": 8
+    "unresolved": 7
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:13.845246+00:00",
+  "generated_at": "2026-12-18T14:46:14.312495+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
     "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
-    "latest_receipt_path": "operations/receipts/op_0f005d0a875b4d1291b4b071765bcef8.json",
+    "latest_receipt_path": "operations/receipts/op_360cebedf2dc4cc1b21f13d952d12724.json",
     "latest_request_path": "operations/requests/op_6ae72b486be34f34adf5d74dc6378ee2.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_6ae72b486be34f34adf5d74dc6378ee2.json"
-      }
-    ],
-    "receipt_count": 17,
+    "pending": [],
+    "receipt_count": 18,
     "request_count": 18
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
@@ -277,6 +271,68 @@
       "scopes": [],
       "tip": "f92d9b623c51813bc627069eaad3e24273afadb1",
       "uncertainty": []
+    },
+    {
+      "activity": "Idle",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
+      "completion": "Complete",
+      "context_status": "not_recorded",
+      "continuation": [],
+      "current_presence": "present",
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+        "basis": "excluded",
+        "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "host_evidence",
+            "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+            "reference": "https://github.com/vixttha/LFVM/blob/6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a/branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json",
+            "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+            "source": "GitHub LFVM exact revision"
+          },
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Version-Issues-Hub",
+            "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+            "source": "vixttha"
+          }
+        ],
+        "expected_head": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
+        "expected_tip": "3a81d55c23850b089084d48a925b1765147379dd",
+        "id": "mem_6adc8d90a69741879137fb6cfc740541",
+        "previous_membership_id": null,
+        "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
+        "recorded_at": "2026-12-18T14:46:11.678400+00:00",
+        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+      },
+      "decision_path": "workspace/memberships/mem_6adc8d90a69741879137fb6cfc740541.json",
+      "disposition": "Active",
+      "effective_membership": "Not Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unintegrated",
+      "membership_history": [
+        "workspace/memberships/mem_6adc8d90a69741879137fb6cfc740541.json"
+      ],
+      "name": "Version-Issues-Hub",
+      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+      "purpose": "Infrastructure",
+      "record_path": "branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json",
+      "recorded_membership": "Not Participating",
+      "reports": [],
+      "scopes": [],
+      "tip": "3a81d55c23850b089084d48a925b1765147379dd",
+      "uncertainty": []
     }
   ],
   "observation_configuration": {
@@ -357,7 +413,7 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [
     {
@@ -538,7 +594,7 @@
   ],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "e7c0546290094e756ef66c8ea9f3e3a87c5894f8",
+  "source_head": "bc3bcd12f874a362d1b0a4a1d41d078aa5a63a75",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -742,70 +798,6 @@
       "tip": "def245737c883520792dab3bc8fd15290c361c5a",
       "uncertainty": [
         "membership_not_evidenced"
-      ]
-    },
-    {
-      "activity": "Idle",
-      "authority_status": "external_verification_required",
-      "branch_context": null,
-      "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
-      "completion": "Complete",
-      "context_status": "not_recorded",
-      "continuation": [],
-      "current_presence": "present",
-      "decision": {
-        "actor": "vixttha",
-        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
-        "basis": "excluded",
-        "branch_id": "br_bcdae6c0451748908f86c4a4df82d98b",
-        "decision_status": "accepted",
-        "evidence": [
-          {
-            "kind": "host_evidence",
-            "recorded_at": "2026-12-18T14:46:11.678400+00:00",
-            "reference": "https://github.com/vixttha/LFVM/blob/6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a/branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json",
-            "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
-            "source": "GitHub LFVM exact revision"
-          },
-          {
-            "kind": "owner_declaration",
-            "recorded_at": "2026-12-18T14:46:11.678400+00:00",
-            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Version-Issues-Hub",
-            "revision": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
-            "source": "vixttha"
-          }
-        ],
-        "expected_head": "6f06bedc2f8cd15b2a7ff75dbb357b87ae60c46a",
-        "expected_tip": "3a81d55c23850b089084d48a925b1765147379dd",
-        "id": "mem_6adc8d90a69741879137fb6cfc740541",
-        "previous_membership_id": null,
-        "reason": "Permanent optional issue/version support; installed ledger empty, current repository has no open issues. No current issue-version work or upstream qualification is asserted.",
-        "recorded_at": "2026-12-18T14:46:11.678400+00:00",
-        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-        "schema_version": 1,
-        "scope_ids": [],
-        "state": "Not Participating",
-        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
-      },
-      "decision_path": "workspace/memberships/mem_6adc8d90a69741879137fb6cfc740541.json",
-      "disposition": "Active",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unintegrated",
-      "membership_history": [
-        "workspace/memberships/mem_6adc8d90a69741879137fb6cfc740541.json"
-      ],
-      "name": "Version-Issues-Hub",
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Infrastructure",
-      "record_path": "branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json",
-      "recorded_membership": "Not Participating",
-      "reports": [],
-      "scopes": [],
-      "tip": "3a81d55c23850b089084d48a925b1765147379dd",
-      "uncertainty": [
-        "metadata_operation_reconciliation_required"
       ]
     }
   ],
