@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "503ec2610d2dbd3d1c0b1b0df53fa468768f5415996eb728f325b0f1524a84ee",
+  "canonical_digest": "0dedd8b7eb96729047a91e88b29ec787d828be8a4089300854dc05bca93baf3f",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:51.052898+00:00",
+  "generated_at": "2026-12-18T14:45:53.246230+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 25,
-    "latest_event_path": "history/events/evt_642607d426594791a650b1708b9fcb53.json",
+    "history_count": 26,
+    "latest_event_path": "history/events/evt_2f644fbdb87a457b8b3b825becd1ba16.json",
     "latest_receipt_path": "operations/receipts/op_176fbd0bfd8642658c27d4aa85beafa7.json",
     "latest_request_path": "operations/requests/op_837c647d06e64f158ec14693045d37c3.json",
     "pending": [
@@ -113,7 +113,7 @@
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "b03def3514059dd17d99b57a030d5fcd9731ddf5",
+  "source_head": "5aec0028cf2cfa472b7c65f7c50d1c8f49e70c34",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -407,25 +407,25 @@
       ]
     },
     {
-      "activity": "Unknown",
+      "activity": "Dormant",
       "authority_status": "external_verification_required",
       "branch_context": null,
       "branch_id": "br_35dc8f50c4af465eb89cb907ecc08f09",
-      "completion": "Unknown",
+      "completion": "Complete",
       "context_status": "not_recorded",
       "continuation": [],
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Legacy",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
-      "integration": "Unknown",
+      "integration": "Integrated",
       "membership_history": [],
       "name": "review/provenistem-032-legacy-qualified",
       "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Unknown",
+      "purpose": "Audit",
       "record_path": "branches/records/br_35dc8f50c4af465eb89cb907ecc08f09.json",
       "recorded_membership": "Unresolved",
       "reports": [],

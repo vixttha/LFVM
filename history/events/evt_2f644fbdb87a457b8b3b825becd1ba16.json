@@ -1,0 +1,67 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "review/provenistem-032-legacy-qualified",
+    "presence": "present",
+    "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "after_classification": {
+    "activity": "Dormant",
+    "completion": "Complete",
+    "disposition": "Legacy",
+    "historical_role": "Snapshot",
+    "integration": "Integrated",
+    "purpose": "Audit",
+    "restrictions": "Read-only"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "review/provenistem-032-legacy-qualified",
+    "presence": "present",
+    "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_35dc8f50c4af465eb89cb907ecc08f09",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:51.052898+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:51.052898+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "b03def3514059dd17d99b57a030d5fcd9731ddf5",
+  "id": "evt_2f644fbdb87a457b8b3b825becd1ba16",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Historical qualified adoption snapshot shares the exact selected permanent Provenistem tip. Integrated here means the candidate is identical to the permanent branch, not merged to main or currently passing CI.",
+  "recorded_at": "2026-12-18T14:45:51.052898+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "1c65ee9e25293c22357ab87b99e82d5d3c9fff52",
+  "workspace_membership_id": null
+}
