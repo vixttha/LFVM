@@ -1,7 +1,7 @@
 # Version-Issues-Hub
 
-#RETIRED
-#NEVER-READ-THIS-BRANCH
+# RETIRED
+# NEVER-READ-THIS-BRANCH
 
 Standalone VIB branch. Do not merge into the product. Start with [AGENTS.md](AGENTS.md) and [WORKFLOW.md](WORKFLOW.md). The installed package pin and target identity are in [vib-install.json](vib-install.json). The [ledger](ledger/issue-versions.json) and [handoff](ledger/handoff.json) belong to the adopter.
 
