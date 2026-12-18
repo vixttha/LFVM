@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 5274b5119513cb18fe4107687a9e3419a7e85e23
+Projection input head: 1ae1dfecbafd7e3d73afb30d446e6e5d414d8653
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;58&#46;898991&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;59&#46;309830&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_f92d417e64f04b87ac8ef9ed6dcc970d.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_cff111bf214245e8b0b37867878a7371.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -49,7 +48,7 @@ Start with a supported participating decision and its current scope. Confirm the
 
 Earlier outstanding scopes retain obligations at their recorded revision. Their blockers are not automatically current blockers; consult the latest branch context and authorized scope evidence. Unknown membership does not mean active work, retirement or exclusion.
 
-Participating: 0 | Recorded exclusions: 0 | Unresolved membership: 13
+Participating: 0 | Recorded exclusions: 1 | Unresolved membership: 12
 
 No actionable implementation continuation is established by current recorded scopes.
 
@@ -64,11 +63,12 @@ None recorded.
 
 None recorded.
 
-## Recorded exclusions (0)
+## Recorded exclusions (1)
 
-None recorded.
+- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) — Not Participating; recorded membership Not Participating; Idle; present; purpose Release; disposition Active; completion Incomplete; integration Unknown; tip de4503a783504dcdfc066482bfbf004e9b0287fe
+  - [Latest decision](../workspace/memberships/mem_1ca93bac30d444688006b3055584eb9d.json) · basis excluded
 
-## Unresolved or requiring reconciliation (13)
+## Unresolved or requiring reconciliation (12)
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_06ede372e97f4d72945f5de4b52d0fc4.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip bace5e3651dff9ee460b85cbdfa28b378484cfac
   - Uncertainty: membership_not_evidenced
@@ -82,9 +82,6 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip b0b90208a795acb9de3127ab4d28194ec96b6d5f
   - Uncertainty: membership_not_evidenced
-- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) — Unresolved; recorded membership Not Participating; Idle; present; purpose Release; disposition Active; completion Incomplete; integration Unknown; tip de4503a783504dcdfc066482bfbf004e9b0287fe
-  - [Latest decision](../workspace/memberships/mem_1ca93bac30d444688006b3055584eb9d.json) · basis excluded
-  - Uncertainty: metadata_operation_reconciliation_required
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip def245737c883520792dab3bc8fd15290c361c5a
   - Uncertainty: membership_not_evidenced
 - [readme&#45;hq](../branches/records/br_a5494b84f37c487d80916563211efb9f.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Documentation; disposition Active; completion Complete; integration Unintegrated; tip 46ab6fad67857df1d44ec2c381ed69fedf6b8511

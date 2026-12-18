@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;LFVM
 
-Projection input head: 5274b5119513cb18fe4107687a9e3419a7e85e23
+Projection input head: 1ae1dfecbafd7e3d73afb30d446e6e5d414d8653
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;58&#46;898991&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;59&#46;309830&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 13 | Present: 13 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json) — 13 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_f92d417e64f04b87ac8ef9ed6dcc970d.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_cff111bf214245e8b0b37867878a7371.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 27. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -100,10 +99,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Active / None
   - Activity / completion / integration / restrictions: Idle / Complete / Unintegrated / Owner Approval Required
   - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip b0b90208a795acb9de3127ab4d28194ec96b6d5f · [classification](../history/events/evt_0f34c0bfc576451f8bdc735fac234be4.json) · 2 event(s)
-- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) (default branch) — present / fresh / identity observed / metadata_operation_reconciliation_required, recorded_incomplete
+- [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) (default branch) — present / fresh / identity observed / recorded_incomplete
   - Purpose / disposition / historical role: Release / Active / None
   - Activity / completion / integration / restrictions: Idle / Incomplete / Unknown / Owner Approval Required
-  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip de4503a783504dcdfc066482bfbf004e9b0287fe · [classification](../history/events/evt_dd6a6dea032d4cf88cbe1736d8579ba5.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_4c058f9394034eb4b4b55f96ab1e1060.json)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip de4503a783504dcdfc066482bfbf004e9b0287fe · [classification](../history/events/evt_dd6a6dea032d4cf88cbe1736d8579ba5.json) · 2 event(s)
 - [Provenistem](../branches/records/br_53ab3e1266234d009727fdba8a778f2f.json) — present / fresh / identity observed / recorded_blocked, recorded_incomplete
   - Purpose / disposition / historical role: Infrastructure / Active / None
   - Activity / completion / integration / restrictions: Blocked / Incomplete / Unintegrated / Owner Approval Required
