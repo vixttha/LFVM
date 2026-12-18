@@ -1,0 +1,34 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "excluded",
+  "branch_id": "br_7c13ebb7d3254f65a74e065bbbce2972",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:59.667941+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/5dfd715a9cd438422beb8d4bcf5d97d0d1035253/branches/records/br_7c13ebb7d3254f65a74e065bbbce2972.json",
+      "revision": "5dfd715a9cd438422beb8d4bcf5d97d0d1035253",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:45:59.667941+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Brand-Identity",
+      "revision": "5dfd715a9cd438422beb8d4bcf5d97d0d1035253",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "5dfd715a9cd438422beb8d4bcf5d97d0d1035253",
+  "expected_tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+  "id": "mem_3760f74d60a44bb3998a92f2b3398127",
+  "previous_membership_id": null,
+  "reason": "Permanent optional branding support kit installed; LFVM proposed name/positioning only, no accepted artwork or brand lock. No presently assigned brand work.",
+  "recorded_at": "2026-12-18T14:45:59.667941+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}

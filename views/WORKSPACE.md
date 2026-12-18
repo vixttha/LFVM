@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 5dfd715a9cd438422beb8d4bcf5d97d0d1035253
+Projection input head: c87c462a3285c98a107cd577f141278ab8746a45
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;59&#46;667941&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;46&#58;01&#46;818932&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -75,8 +75,9 @@ None recorded.
   - Uncertainty: membership_not_evidenced
 - [arch&#45;install&#47;v0&#46;0&#46;1&#46;8&#45;lfvm](../branches/records/br_035242dbf56744f391a1bd0770d1aace.json) — Unresolved; recorded membership Unresolved; Dormant; present; purpose Infrastructure; disposition Legacy; completion Complete; integration Unintegrated; tip 5e8ab28cadff2ac35d9409627f2609efa5a0f53b
   - Uncertainty: membership_not_evidenced
-- [Brand&#45;Identity](../branches/records/br_7c13ebb7d3254f65a74e065bbbce2972.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip b7c1880a27d88ae88f656efaa2946b1d3e499d2f
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [Brand&#45;Identity](../branches/records/br_7c13ebb7d3254f65a74e065bbbce2972.json) — Unresolved; recorded membership Not Participating; Idle; present; purpose Infrastructure; disposition Active; completion Incomplete; integration Unintegrated; tip b7c1880a27d88ae88f656efaa2946b1d3e499d2f
+  - [Latest decision](../workspace/memberships/mem_3760f74d60a44bb3998a92f2b3398127.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;library](../branches/records/br_140e2b366c0a43138f8ba47b260b442e.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 93a79040916131d66c214d0d38266e90a6fca119
   - Uncertainty: membership_not_evidenced
 - [library&#45;of&#45;free&#45;virtual&#45;machines&#45;spreadsheet&#45;template](../branches/records/br_2611ae1ac402465489183c67e9bf5c73.json) — Unresolved; recorded membership Unresolved; Blocked; present; purpose Feature; disposition Active; completion Incomplete; integration Unintegrated; tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9
