@@ -1,0 +1,44 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; review/provenistem-032-legacy-adoption workspace_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_886af85cbad647248f51e10d0937479b",
+  "expected_head": "6cda4a9b2a184c173d08373c332544510821d559",
+  "expected_refs": {
+    "A.R.C.H": "6cda4a9b2a184c173d08373c332544510821d559",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+  "expected_tree": "13e2b7fec2914317bb49f43e1ee56cdd86044456",
+  "id": "op_4cf2db13829349bcbc939375bd292625",
+  "kind": "metadata",
+  "name": "review/provenistem-032-legacy-adoption",
+  "operation": "workspace_decision",
+  "payload_digest": "3644f941750af2369d6487d9fa4e19436b341bdb72561b34841ccf0fb4e67bba",
+  "planned_changes": [
+    {
+      "after": "fb1174fbc0d3a4535740f5159c78a261a98bea2e",
+      "before": null,
+      "path": "workspace/memberships/mem_c45ed57d603042cc92e2bda0034b8474.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Preserved review-only candidate of the .32 legacy conversion. Successful historical review run; diverges from the selected permanent revision by one commit on each side. Keep as evidence, not active development.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:46:24.212047+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}
