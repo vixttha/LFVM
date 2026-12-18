@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Provenistem",
+    "presence": "present",
+    "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "after_classification": {
+    "activity": "Blocked",
+    "completion": "Incomplete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "Provenistem",
+    "presence": "present",
+    "tip": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_53ab3e1266234d009727fdba8a778f2f",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:31.695301+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/PROVENISTEM-ADOPTION-032.json",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:31.695301+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/def245737c883520792dab3bc8fd15290c361c5a/LFVM-CONTEXT.md",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:31.695301+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/48266868706",
+      "revision": "def245737c883520792dab3bc8fd15290c361c5a",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "3fe65336e67c7d3883b50b5e427329775cb88076",
+  "id": "evt_e42b3e899d9743e98ba1bf759851226c",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent .32 catalog (40 features, 18 ideas); native check/build passed but exact push CI failed because generated indexes drifted. Current owner-requested adoption maintenance is outstanding.",
+  "recorded_at": "2026-12-18T14:45:31.695301+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "1c65ee9e25293c22357ab87b99e82d5d3c9fff52",
+  "workspace_membership_id": null
+}
