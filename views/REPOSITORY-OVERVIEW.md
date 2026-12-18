@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;LFVM
 
-Projection input head: 164f487b73b40494f5d65a7b46901c6d54b8ded2
+Projection input head: 520b0ba8bfa1e7bbb1079afe8c43e4d363064ea2
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;28&#46;942705&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;29&#46;181967&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,8 +33,9 @@ Known identities: 13 | Present: 13 | Absent: 0 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_6f10b641dd854241b0c79a7faf8810d4.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_c946d05112c24ab889a32b973dce9ff4.json) — 2 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json) — 3 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 2 · [Latest recorded receipt](../operations/receipts/op_9290ddf1510f4bf7a6ca9f8527ea3e25.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -49,7 +50,7 @@ Recorded branch events: 17. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -95,10 +96,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip 60b0841bedfc592fcf77ede4a7dd63a978a42fd9 · [discovered](../history/events/evt_66812764a61c4776ba622faa4cc5f9ff.json) · 1 event(s)
-- [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — present / fresh / identity observed
+- [Lydite&#45;Test&#45;Vault](../branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip b0b90208a795acb9de3127ab4d28194ec96b6d5f · [discovered](../history/events/evt_07f8298868394885bf8303a22e7e9af5.json) · 1 event(s)
+  - [Observation](../observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json) · tip b0b90208a795acb9de3127ab4d28194ec96b6d5f · [discovered](../history/events/evt_07f8298868394885bf8303a22e7e9af5.json) · 1 event(s) · [Unresolved metadata operation](../operations/requests/op_183bc9b60b7f4581a98ce41f00db487d.json)
 - [main](../branches/records/br_47a77d16a2f64f9a804221f2139cf34c.json) (default branch) — present / fresh / identity observed / recorded_incomplete
   - Purpose / disposition / historical role: Release / Active / None
   - Activity / completion / integration / restrictions: Idle / Incomplete / Unknown / Owner Approval Required

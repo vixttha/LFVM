@@ -1,0 +1,49 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; Lydite-Test-Vault lifecycle_decision exact intent; verified owner-triggered GitHub Actions run 50318609182/1",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+  "expected_head": "520b0ba8bfa1e7bbb1079afe8c43e4d363064ea2",
+  "expected_refs": {
+    "A.R.C.H": "520b0ba8bfa1e7bbb1079afe8c43e4d363064ea2",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "expected_tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+  "expected_tree": "6195af3fe58f828ee9321d80e4746e911cc27c74",
+  "id": "op_183bc9b60b7f4581a98ce41f00db487d",
+  "kind": "metadata",
+  "name": "Lydite-Test-Vault",
+  "operation": "lifecycle_decision",
+  "payload_digest": "1417a9ff06c9c51cdca6c457d0a58b65635aed9ad58161fa389bc6deb999ab89",
+  "planned_changes": [
+    {
+      "after": "aa8ed0148b2310e2420fe48988f2a224bb54454d",
+      "before": "a8ad2cc88ccc66186d381abc71d4706b15f93da2",
+      "path": "branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json"
+    },
+    {
+      "after": "90c09ab334d040cf3578697b12288e4c9cda8b7c",
+      "before": null,
+      "path": "history/events/evt_0f34c0bfc576451f8bdc735fac234be4.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
+  "record_type": "request",
+  "recorded_at": "2026-12-18T14:45:29.181967+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "target_presence": "present"
+}
