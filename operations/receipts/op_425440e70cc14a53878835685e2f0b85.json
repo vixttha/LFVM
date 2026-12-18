@@ -1,0 +1,41 @@
+{
+  "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+  "changed_records": [
+    {
+      "after": "95235ffaf11640981e2461e8acf8126e991876e5",
+      "before": null,
+      "path": "workspace/memberships/mem_f70b1c395d1c4d489656b92d654b3a2c.json"
+    }
+  ],
+  "expected_head": "d2d7e46226a6cf60d8dd694fecf0a01d28d55216",
+  "id": "op_425440e70cc14a53878835685e2f0b85",
+  "intent_head": "acdf452a16bc55e989313ed0edb9be3256e0997b",
+  "kind": "metadata",
+  "limitations": [],
+  "observed_head": "d2d7e46226a6cf60d8dd694fecf0a01d28d55216",
+  "observed_refs": {
+    "A.R.C.H": "d2d7e46226a6cf60d8dd694fecf0a01d28d55216",
+    "Brand-Identity": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+    "Lydite-Test-Vault": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+    "Provenistem": "def245737c883520792dab3bc8fd15290c361c5a",
+    "Veraphify": "f92d9b623c51813bc627069eaad3e24273afadb1",
+    "Version-Issues-Hub": "3a81d55c23850b089084d48a925b1765147379dd",
+    "arch-install/v0.0.1.8-lfvm": "5e8ab28cadff2ac35d9409627f2609efa5a0f53b",
+    "library-of-free-virtual-machines-spreadsheet-library": "93a79040916131d66c214d0d38266e90a6fca119",
+    "library-of-free-virtual-machines-spreadsheet-template": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
+    "main": "de4503a783504dcdfc066482bfbf004e9b0287fe",
+    "readme-hq": "46ab6fad67857df1d44ec2c381ed69fedf6b8511",
+    "review/provenistem-032-legacy-adoption": "1f3fa43e0f1423156d9512b59c4fde60e4b4843b",
+    "review/provenistem-032-legacy-qualified": "def245737c883520792dab3bc8fd15290c361c5a"
+  },
+  "observed_tree": "2722951e84ce831357565d32643eda0e0599a216",
+  "operation": "workspace_decision",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-18T14:46:05.106598+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "request_id": "op_142df66d650c48e6a5e5fcb55b33f837",
+  "schema_version": 1
+}

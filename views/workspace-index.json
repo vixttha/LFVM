@@ -1,28 +1,22 @@
 {
-  "canonical_digest": "b5dd52ee36f64c345f5c47108c651ce12a659771c8d6fd91ba26f2761433a925",
+  "canonical_digest": "d02ec7ca08205180c0aefd46eacaed016aa641ab35e5f8c4f30863d8b8146bf9",
   "counts": {
-    "not_participating": 2,
+    "not_participating": 3,
     "participating": 0,
-    "unresolved": 11
+    "unresolved": 10
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:46:04.672237+00:00",
+  "generated_at": "2026-12-18T14:46:05.106598+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 27,
     "latest_event_path": "history/events/evt_66fa7c629c8f4b6f814bd6a74d123aea.json",
-    "latest_receipt_path": "operations/receipts/op_2c9b0f7f010d4c54ab490b0fad0d591e.json",
+    "latest_receipt_path": "operations/receipts/op_425440e70cc14a53878835685e2f0b85.json",
     "latest_request_path": "operations/requests/op_142df66d650c48e6a5e5fcb55b33f837.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_142df66d650c48e6a5e5fcb55b33f837.json"
-      }
-    ],
-    "receipt_count": 14,
+    "pending": [],
+    "receipt_count": 15,
     "request_count": 15
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
@@ -90,6 +84,68 @@
       "reports": [],
       "scopes": [],
       "tip": "b7c1880a27d88ae88f656efaa2946b1d3e499d2f",
+      "uncertainty": []
+    },
+    {
+      "activity": "Idle",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+      "completion": "Complete",
+      "context_status": "not_recorded",
+      "continuation": [],
+      "current_presence": "present",
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+        "basis": "excluded",
+        "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "host_evidence",
+            "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+            "reference": "https://github.com/vixttha/LFVM/blob/89b09bcc7d847e348acabdade5cacae624c31f4e/branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
+            "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+            "source": "GitHub LFVM exact revision"
+          },
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Lydite-Test-Vault",
+            "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+            "source": "vixttha"
+          }
+        ],
+        "expected_head": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+        "expected_tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+        "id": "mem_f70b1c395d1c4d489656b92d654b3a2c",
+        "previous_membership_id": null,
+        "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
+        "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+      },
+      "decision_path": "workspace/memberships/mem_f70b1c395d1c4d489656b92d654b3a2c.json",
+      "disposition": "Active",
+      "effective_membership": "Not Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unintegrated",
+      "membership_history": [
+        "workspace/memberships/mem_f70b1c395d1c4d489656b92d654b3a2c.json"
+      ],
+      "name": "Lydite-Test-Vault",
+      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
+      "purpose": "Infrastructure",
+      "record_path": "branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
+      "recorded_membership": "Not Participating",
+      "reports": [],
+      "scopes": [],
+      "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
       "uncertainty": []
     },
     {
@@ -233,12 +289,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "acdf452a16bc55e989313ed0edb9be3256e0997b",
+  "source_head": "d2d7e46226a6cf60d8dd694fecf0a01d28d55216",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -355,70 +411,6 @@
       "tip": "60b0841bedfc592fcf77ede4a7dd63a978a42fd9",
       "uncertainty": [
         "membership_not_evidenced"
-      ]
-    },
-    {
-      "activity": "Idle",
-      "authority_status": "external_verification_required",
-      "branch_context": null,
-      "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
-      "completion": "Complete",
-      "context_status": "not_recorded",
-      "continuation": [],
-      "current_presence": "present",
-      "decision": {
-        "actor": "vixttha",
-        "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
-        "basis": "excluded",
-        "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
-        "decision_status": "accepted",
-        "evidence": [
-          {
-            "kind": "host_evidence",
-            "recorded_at": "2026-12-18T14:46:02.610108+00:00",
-            "reference": "https://github.com/vixttha/LFVM/blob/89b09bcc7d847e348acabdade5cacae624c31f4e/branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
-            "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
-            "source": "GitHub LFVM exact revision"
-          },
-          {
-            "kind": "owner_declaration",
-            "recorded_at": "2026-12-18T14:46:02.610108+00:00",
-            "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Lydite-Test-Vault",
-            "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
-            "source": "vixttha"
-          }
-        ],
-        "expected_head": "89b09bcc7d847e348acabdade5cacae624c31f4e",
-        "expected_tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
-        "id": "mem_f70b1c395d1c4d489656b92d654b3a2c",
-        "previous_membership_id": null,
-        "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
-        "recorded_at": "2026-12-18T14:46:02.610108+00:00",
-        "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-        "schema_version": 1,
-        "scope_ids": [],
-        "state": "Not Participating",
-        "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
-      },
-      "decision_path": "workspace/memberships/mem_f70b1c395d1c4d489656b92d654b3a2c.json",
-      "disposition": "Active",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unintegrated",
-      "membership_history": [
-        "workspace/memberships/mem_f70b1c395d1c4d489656b92d654b3a2c.json"
-      ],
-      "name": "Lydite-Test-Vault",
-      "observation_path": "observations/runs/obs_c308eba70a494c0a9fa1a7c1732ce95c.json",
-      "purpose": "Infrastructure",
-      "record_path": "branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
-      "recorded_membership": "Not Participating",
-      "reports": [],
-      "scopes": [],
-      "tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
-      "uncertainty": [
-        "metadata_operation_reconciliation_required"
       ]
     },
     {
