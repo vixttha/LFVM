@@ -25,14 +25,15 @@ jobs:
           python -B tools/library.py check
           python -B tools/library.py build
           git diff --exit-code
+          python -B tools/library.py check
           python -B tools/verify_lfvm_catalog.py
       - name: Upstream regression suite on pinned neutral fixture
         run: |
           set -euo pipefail
           git init -q "$RUNNER_TEMP/provenistem-source"
-          git -C "$RUNNER_TEMP/provenistem-source" fetch --no-tags --depth=1 https://github.com/vixttha/Provenistem.git f676059bf15e466d18a0d49c317920c8c1160418
+          git -C "$RUNNER_TEMP/provenistem-source" fetch --no-tags --depth=1 https://github.com/vixttha/Provenistem.git 9e0308b01b1276869eeb3021b748da3677ff4ce5
           git -C "$RUNNER_TEMP/provenistem-source" checkout --detach FETCH_HEAD
-          test "$(git -C "$RUNNER_TEMP/provenistem-source" rev-parse HEAD)" = f676059bf15e466d18a0d49c317920c8c1160418
+          test "$(git -C "$RUNNER_TEMP/provenistem-source" rev-parse HEAD)" = 9e0308b01b1276869eeb3021b748da3677ff4ce5
           cd "$RUNNER_TEMP/provenistem-source/packages/provenistem"
           python -B -m unittest discover -s tests -v
       - name: Record exact revision and clean checkout

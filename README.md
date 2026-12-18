@@ -1,28 +1,12 @@
-# Provenistem — v0.0.2
+# LFVM Provenistem catalog · v0.0.2.32 Full
 
-**Product:** Provenistem · **Versioning:** independent · **Mode:** portable, standalone and optionally host-integrated. Governance-Branch can offer a separately authorized optional adapter without becoming dependent on Provenistem; Provenistem does not require Governance. This branch documents a future neutral package contract and does not republish the historical v0.0.2 release.
+This is LFVM’s populated Ideas & Features catalog, not a blank starter or a workbook release. The preserved installation baseline has 18 ideas and 40 features. Start with the [idea index](ideas/INDEX.md), [feature index](features/INDEX.md), and [official .32 adoption receipt](PROVENISTEM-ADOPTION-032.json). [LFVM-INSTALL.json](LFVM-INSTALL.json) records the pre-upgrade installation and stays unchanged for history.
 
-The earlier v0.0.1 design remains a historical baseline; the v0.0.2 private tag is immutable. See the [product-neutral provenance boundary](docs/PROVENANCE.md) and [owner-locked optional integration rules](docs/PORTABILITY-AND-MODULE-CONTRACT.md). Internal development audit reports and CI machinery are excluded from portable packages.
+Canonical records live in `ideas/records/` and `features/records/`. Use the [official .32 adoption documentation](docs/ADOPTION.md) for package guidance. This branch already has the Full profile; do not reinstall it or empty canonical records to run source tests. The license and notice files preserve the portable package terms; the [MIT notice](MIT-LICENSE.md) remains separate.
 
-**Provenistem is a portable Ideas & Features tracker for any project.** Record ideas and features, connect related items, and follow their status and development progress. Decision, origin, testing and evidence-reference fields are supporting tracking details—not a broader governance or verification product. [This simple scope is owner-locked.](docs/PRODUCT-SCOPE-LOCK.md)
+On an isolated checkout of this branch, run `python -B tools/library.py check`, `python -B tools/library.py build`, and `python -B tools/library.py check` again. Regeneration should leave the tracked indexes unchanged on a verified commit. `python -B tools/verify_lfvm_catalog.py` checks LFVM’s original IDs, official .32 engine and schema pins, historical receipt, and no-release boundary. CI runs upstream regressions on a separate neutral fixture pinned to the .32 source revision, not on the populated catalog. Green catalog checks do not authorize workbook production or a release.
 
-Provenistem contains exactly two portable record libraries:
-
-- [Ideas](ideas/README.md): possibilities, pros/cons, reasons, exploration, and human decisions.
-- [Features](features/README.md): stable capability identities, implementation status, scoped evidence, and references to ideas.
-
-A human can use the files directly in GitHub. An LLM can read and suggest edits by following [the agent guide](LIBRARY-AGENT-GUIDE.md). No plugin, Governance installation, cloud service, runner, Python, or local environment is required to *use the records*.
-
-**Starts empty.** `ideas/records/` and `features/records/` intentionally contain no real adopter records. Documents in `templates/` are synthetic examples only, never canonical project data.
-
-## Quick use (GitHub website only)
-
-1. Copy `README.md`, `LICENSE`, `LIBRARY-AGENT-GUIDE.md`, `ideas/`, `features/`, `docs/`, and `templates/` into one isolated, collision-free library root. Select the reviewed portable package directory (`packages/provenistem/` in the development repository) as the copy source. The agent guide and example templates are optional to **use**; keep the files so all included links resolve. Preserve the [MIT license](LICENSE) and its copyright and permission notices. Never overwrite existing paths. See [adoption instructions](docs/ADOPTION.md).
-2. For a new idea, copy [the example](templates/idea.example.json) into `ideas/records/IDEA-000001.json`, edit its ID, title, and facts. For a new feature, use [the feature example](templates/feature.example.json) at `features/records/FEAT-000001.json`. Use the next unused ID, never recycle an ID.
-3. Link features to existing ideas by `idea_ids`; keep decisions, implementation, tests, and release claims separate.
-4. Edit or regenerate `INDEX.md` as a **read-only view** of records; records always prevail if an index becomes stale. An optional standard-library-only Python helper can validate and generate indexes, but is *not required*.
-
-For optional validation, add `tools/` to the basic copy. For optional tests, add both `tools/` and `tests/` to the complete basic copy. From the library root (the directory containing `ideas/` and `features/`), use `python tools/library.py check` for record/index validation and `python tools/library.py build` only when authorized to regenerate derived indexes. Run `python -m unittest discover -s tests -v` only in a clean, isolated starter or synthetic test copy with empty canonical record directories. Do not run the full source-distribution regression suite against a populated host; validate its own records with `check` and use `build` only with approval. Never empty host records to satisfy a test. Python is not needed for manual record use. **v0.0.2 adds count-neutral populated-adopter tests, a bounded validator, local `maxLength` schema support and read-only `python tools/adopter.py <host-library-root>` no-clobber planning.** Starter publishers can also use `python tools/library.py check --expect-empty`; do **not** apply that flag to populated adopters.
+## Historical package notes
 
 ### Exact numeric identity (forward repair)
 
