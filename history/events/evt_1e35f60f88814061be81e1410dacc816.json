@@ -1,0 +1,74 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "f92d9b623c51813bc627069eaad3e24273afadb1"
+  },
+  "after_classification": {
+    "activity": "Idle",
+    "completion": "Complete",
+    "disposition": "Active",
+    "historical_role": "None",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Owner Approval Required"
+  },
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "before": {
+    "name": "Veraphify",
+    "presence": "present",
+    "tip": "f92d9b623c51813bc627069eaad3e24273afadb1"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_6fac064886b04a2ea80356e03ab23d08",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:34.287916+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/f92d9b623c51813bc627069eaad3e24273afadb1/LFVM-CONTEXT.md",
+      "revision": "f92d9b623c51813bc627069eaad3e24273afadb1",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:34.287916+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/f92d9b623c51813bc627069eaad3e24273afadb1/LFVM-REPAIR.json",
+      "revision": "f92d9b623c51813bc627069eaad3e24273afadb1",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:45:34.287916+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/45937799271",
+      "revision": "f92d9b623c51813bc627069eaad3e24273afadb1",
+      "source": "GitHub LFVM exact revision"
+    }
+  ],
+  "expected_head": "ad75cd0867bfda9a238b0a95eb0784e74298c665",
+  "id": "evt_1e35f60f88814061be81e1410dacc816",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_c308eba70a494c0a9fa1a7c1732ce95c",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Permanent archive/evidence support kit and scoped repair passed; no eligible Graphify receipt or archive asserted. No current separate archive work.",
+  "recorded_at": "2026-12-18T14:45:34.287916+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "6ab2139c124925cd45fbf48724926e8d5b64d2d2",
+  "workspace_membership_id": null
+}
