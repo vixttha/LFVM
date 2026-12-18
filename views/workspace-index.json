@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "dd32222b470ac77c6a5f0cacbda6a82fce95a04f318c9226b8f7f6ccda8d0fb1",
+  "canonical_digest": "eb48fd12a29b3bc68e2b52aeee4e4e34dee2df48b15fb26901df9f3a18ab4d11",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,16 +8,22 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-18T14:45:22.825894+00:00",
+  "generated_at": "2026-12-18T14:45:24.217109+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 15,
     "latest_event_path": "history/events/evt_90deb6b0fdbf444eb9521fa6d920af8c.json",
     "latest_receipt_path": null,
-    "latest_request_path": null,
-    "pending": [],
+    "latest_request_path": "operations/requests/op_bc40c6ffa2e840b79bc6a7e2733a3f1a.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_bc40c6ffa2e840b79bc6a7e2733a3f1a.json"
+      }
+    ],
     "receipt_count": 0,
-    "request_count": 0
+    "request_count": 1
   },
   "last_observed_at": "2026-12-18T14:45:22.825894+00:00",
   "last_successful_observation_at": "2026-12-18T14:45:22.825894+00:00",
@@ -102,12 +108,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "participating": [],
   "repository": "vixttha/LFVM",
   "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
-  "source_head": "bace5e3651dff9ee460b85cbdfa28b378484cfac",
+  "source_head": "6f810791e449190bb9eaef6931e9adbdb4b720b1",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -310,7 +316,8 @@
       "scopes": [],
       "tip": "de4503a783504dcdfc066482bfbf004e9b0287fe",
       "uncertainty": [
-        "membership_not_evidenced"
+        "membership_not_evidenced",
+        "metadata_operation_reconciliation_required"
       ]
     },
     {
