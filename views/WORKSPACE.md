@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 6c230943eef10d4b11b57ff8f4d53b3d66652ae2
+Projection input head: 66975e9915717717eb76cd571ddd68e58165fb72
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;18T14&#58;45&#58;39&#46;283441&#43;00&#58;00
+Generated: 2026&#45;12&#45;18T14&#58;45&#58;39&#46;624994&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;18T14&#58;45&#58;22&#46;825894&#43;00
 
 Observation source: git&#58;bare
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_613cd2b519224d5b91dafdebf698f3c6.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_a4ab2dd4faf34983983a5722a6ce2455.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_5b827a5dd4a54a5bb43149ca0f806876.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_31577537b85344bfa8e67bc58b84f497.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -95,4 +94,4 @@ None recorded.
 - [Veraphify](../branches/records/br_6fac064886b04a2ea80356e03ab23d08.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip f92d9b623c51813bc627069eaad3e24273afadb1
   - Uncertainty: membership_not_evidenced
 - [Version&#45;Issues&#45;Hub](../branches/records/br_bcdae6c0451748908f86c4a4df82d98b.json) — Unresolved; recorded membership Unresolved; Idle; present; purpose Infrastructure; disposition Active; completion Complete; integration Unintegrated; tip 3a81d55c23850b089084d48a925b1765147379dd
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
