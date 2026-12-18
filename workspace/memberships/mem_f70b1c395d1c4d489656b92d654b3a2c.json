@@ -1,0 +1,34 @@
+{
+  "actor": "vixttha",
+  "authorization": "Owner-directed LFVM branch lifecycle classification and workspace membership reconciliation, 2026-12-18; metadata only; no retirement, rename, deletion, release, development execution or main changes",
+  "basis": "excluded",
+  "branch_id": "br_ba93f43b8ff544af87e2fe84bb45a18e",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+      "reference": "https://github.com/vixttha/LFVM/blob/89b09bcc7d847e348acabdade5cacae624c31f4e/branches/records/br_ba93f43b8ff544af87e2fe84bb45a18e.json",
+      "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+      "source": "GitHub LFVM exact revision"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+      "reference": "https://github.com/vixttha/LFVM/actions/runs/50318609182; owner-delegated exact LFVM metadata reconciliation only; exact owner-authorized membership decision for Lydite-Test-Vault",
+      "revision": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+      "source": "vixttha"
+    }
+  ],
+  "expected_head": "89b09bcc7d847e348acabdade5cacae624c31f4e",
+  "expected_tip": "b0b90208a795acb9de3127ab4d28194ec96b6d5f",
+  "id": "mem_f70b1c395d1c4d489656b92d654b3a2c",
+  "previous_membership_id": null,
+  "reason": "Permanent test-evidence support installation and scoped repair; exact repair run passed. No real workbook validation is asserted; no current separate vault work.",
+  "recorded_at": "2026-12-18T14:46:02.610108+00:00",
+  "repository_id": "repo_50364f3404db4eecaeb40b22fa64706f",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_577e1e69d2e94effb0aa99d6cb389e77"
+}
